@@ -11,31 +11,41 @@
 % Conference (for proceedings/poster)
 
 % Dates
-\published{20 May 2026}
+\published{18 November 2026}
 
 % Editor and reviewers
 
 % Strip abstract fields from bibliography entries (prevents LuaLaTeX parsing issues)
 
 % Title
-\title{Pergeseran Impor Energi dari GCC Pasca Konflik Iran--AS dan
-Dampaknya bagi Indonesia}
+\title{Pergeseran Impor dari Negara \emph{Gulf Cooperation Council}
+(GCC) Pasca Konflik Iran-AS dan Dampaknya bagi Indonesia}
 
 % Authors and affiliations
-\author{Axel Azriel \orcid{0000-0001-8695-0514}}
+\author{Axel Azriel Alfarizqy \orcid{0000-0001-8695-0514}}
 % Running head uses the first author's family name only ("Gupta et al.").
 % The \ifdefined guard makes only the first loop pass take effect.
 \ifdefined\denshortauthorset\else
   \gdef\denshortauthorset{}%
-  \shortauthor{Azriel}%
+  \shortauthor{Alfarizqy}%
 \fi
 \affiliation{Dewan Ekonomi Nasional}
 \email{axel@dewanekonomi.go.id}
+\author{Teresa Hutabarat}
+% Running head uses the first author's family name only ("Gupta et al.").
+% The \ifdefined guard makes only the first loop pass take effect.
+\ifdefined\denshortauthorset\else
+  \gdef\denshortauthorset{}%
+  \shortauthor{Hutabarat}%
+\fi
+\affiliation{Dewan Ekonomi Nasional}
 
 % Keywords
-\keywords{impor energi; GCC; minyak dan gas; Indonesia}
+\keywords{pergeseran impor; Gulf Cooperation Council; Selat
+Hormuz; ketahanan pasokan; Indonesia}
 
 % JEL classification codes
+\jel{F14, F51, Q41, Q48}
 
 % Abbreviations
 
@@ -74,6 +84,24 @@ Dampaknya bagi Indonesia}
 % CSL references support
 
 % Header includes
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\makeatletter
+\newenvironment{plainfigure}[1][tbp]{\@float{figure}[#1]}{\end@float}
+% Indonesian "dan" between the last two authors (the class prints "and")
+\renewcommand*\cup@author@list@and{\ifnum\cup@author@cnt=\@ne\relax\else\ifnum\@tempcnta=\cup@author@cnt\relax\space dan\fi\fi}
+\makeatother
+\newcommand{\figsource}[1]{{\raggedleft\scriptsize\itshape Sumber: #1\par}\vspace{1pt}}
+\newcommand{\fignote}[1]{\par\vspace{2pt}{\raggedright\scriptsize\sffamily #1\par}}
+\captionsetup{justification=raggedright,singlelinecheck=false}
+\newenvironment{daftarreferensi}{\small\setlength{\parskip}{3pt}\everypar{\hangindent=1.5em\hangafter=1}}{\par}
 \makeatletter
 \@ifpackageloaded{caption}{}{\usepackage{caption}}
 \AtBeginDocument{%
@@ -153,303 +181,1780 @@ Dampaknya bagi Indonesia}
 \begin{document}
 
 \begin{abstract}
-Konflik Iran--AS mengganggu arus energi melalui Selat Hormuz dan menekan
-ekspor energi negara-negara GCC. Bagi Indonesia, volume impor energi
-relatif stabil, tetapi porsi GCC menurun pada seluruh komoditas utama.
-Impor LPG semakin bergantung pada Amerika Serikat, sedangkan impor bahan
-bakar minyak terkonsentrasi pada Singapura dan Malaysia. Dibandingkan
-Tiongkok dan India, dampak terhadap Indonesia relatif lebih kecil,
-tetapi risiko gangguan di Selat Hormuz dan Laut Merah masih perlu
-dipantau.
+Naskah ini menganalisis pergeseran ekspor komoditas utama dari negara
+Gulf Cooperation Council (GCC) pasca konflik Iran-Amerika Serikat (AS)
+dan dampaknya terhadap impor Indonesia. Analisis mencakup tujuh
+komoditas, yaitu minyak mentah, produk minyak ringan, diesel, LPG, LNG,
+sulfur, dan baja setengah jadi, dengan menggunakan data Trade Map, Joint
+Organisations Data Initiative (JODI), International Energy Agency (IEA),
+dan OPEC. Hasil analisis menunjukkan bahwa volume ekspor GCC turun
+tajam, terutama untuk produk minyak, LPG, LNG, dan sulfur, sementara
+kekosongan pasokan global terutama diisi oleh AS, Kanada, dan Rusia.
+Kesiapan negara GCC untuk kembali mengekspor juga bervariasi, dengan Uni
+Emirat Arab (UEA) dan Arab Saudi relatif paling siap, sedangkan Kuwait
+dan Qatar paling rentan. Bagi Indonesia, pangsa volume impor dari GCC
+untuk enam komoditas yang diimpor Indonesia turun dari 22,6\% menjadi
+13,6\% pada Maret-Agustus 2026. Total nilai impor naik 60,6\%, sementara
+volumenya hanya naik 8,5\%, sehingga dampak konflik terutama dirasakan
+melalui jalur harga. Pergeseran tersebut juga memindahkan ketergantungan
+Indonesia ke pemasok lain, yaitu AS untuk LPG, Singapura dan Malaysia
+untuk produk minyak ringan, Kanada untuk sulfur, serta Tiongkok untuk
+baja setengah jadi. Oleh karena itu, ketahanan pasokan perlu diperkuat
+melalui diversifikasi pemasok yang lebih seimbang, penguatan stok dan
+distribusi di tingkat provinsi, percepatan Cadangan Penyangga Energi,
+pengurangan kebutuhan impor secara struktural, serta pengalihan subsidi
+BBM menjadi bantuan langsung tunai yang tepat sasaran.
 \end{abstract}
 
-\section{I. PENDAHULUAN}\label{i.-pendahuluan}
+\section{Pendahuluan}\label{pendahuluan}
 
-\subsection{1.1 Latar Belakang}\label{latar-belakang}
+\subsection{\texorpdfstring{Latar Belakang \emph{Shifting} Impor dari
+Timur
+Tengah}{Latar Belakang Shifting Impor dari Timur Tengah}}\label{latar-belakang-shifting-impor-dari-timur-tengah}
 
-Konflik di Timur Tengah sejak akhir Februari 2026 telah mengganggu salah
-satu jalur energi terpenting dunia. Konflik dimulai dengan serangan
-gabungan Amerika Serikat (AS) dan Israel ke Iran pada 28 Februari 2026.
-Iran kemudian menutup Selat Hormuz bagi kapal asing pada 2--4 Maret 2026
-(Gambar 1). Selat Hormuz merupakan jalur distribusi sekitar 20\% pasokan
-minyak global¹, sehingga harga minyak Brent naik dari USD 72 per barel
-pada 27 Februari menjadi sekitar USD 100 per barel pada pertengahan
-Maret 2026. Gangguan terbesar terjadi pada April--Juni 2026, ketika AS
-memberlakukan blokade laut terhadap pelabuhan Iran dan arus minyak
-melalui Selat Hormuz turun menjadi 2,3 juta barel per hari (mb/d).
-(\href{https://ekonomi.bisnis.com/read/20260312/10/1959861/purbaya-ungkap-risiko-konflik-iran-ke-apbn-subsidi-energi-bunga-utang-bengkak}{Bisnis.com})
+Konflik Iran dengan Amerika Serikat (AS) dan Israel sejak akhir Februari
+2026 telah mengganggu perdagangan energi melalui Selat Hormuz dan
+mendorong kenaikan harga minyak dunia. Berbeda dengan Perang Dua Belas
+Hari pada Juni 2025, ketika Iran tidak menutup Selat Hormuz setelah AS
+dan Israel menyerang fasilitas nuklirnya, Iran membatasi pelayaran kapal
+asing setelah kedua negara kembali melancarkan serangan pada 28 Februari
+2026. Selat Hormuz merupakan jalur distribusi minyak yang setara dengan
+20\% konsumsi global, sehingga gangguan pelayaran mendorong harga Brent
+naik dari USD72/barel pada 27 Februari menjadi lebih dari USD100/barel
+pada pertengahan Maret 2026 (Gambar \ref{fig:g01}). Kesepakatan melalui
+Memorandum Islamabad pada Juni 2026 sempat memulihkan pelayaran, tetapi
+konflik kembali meningkat setelah gencatan senjata berakhir pada Juli
+dan AS kembali memberlakukan blokade laut terhadap Iran. Risiko gangguan
+pasokan kemudian meluas ke jalur ekspor alternatif setelah kelompok
+Houthi menyerang kapal kargo di Selat Bab el-Mandeb pada Agustus dan
+serangan drone dari Irak mengenai Pipa East-West Arab Saudi pada
+September 2026. Perluasan risiko tersebut meningkatkan kerentanan jalur
+distribusi minyak melalui Laut Merah yang menjadi alternatif terhadap
+Selat Hormuz (Gambar \ref{fig:g02}).
 
-\begin{quote}
-\textbf{{[}Placeholder Gambar 1 --- Slide 3{]}}\\
-Gambar 1. Kronologi Konflik Timur Tengah dan Gangguan Selat Hormuz,
-Februari--September 2026\\
-Sumber: {[}SUMBER{]}, diolah DEN.
-\end{quote}
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g01-brent.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g02-titik-rawan.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Bloomberg (Berita Harian DEN, 17 November 2026), diolah DEN}
+\caption{Harga Minyak Brent, Januari–November 2026 (USD/Barel)}\label{fig:g01}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Analisis DEN}
+\caption{Titik Rawan dan Jalur Pipa Alternatif Ekspor Minyak Timur Tengah}\label{fig:g02}
+\end{minipage}
+\fignote{Catatan: Harga harian. Garis merah putus-putus menandai awal konflik pada hari perdagangan terakhir sebelum serangan AS–Israel ke Iran (27 Februari 2026). Data 17 November 2026 bersifat sementara.}
+\end{plainfigure}
 
-Upaya de-eskalasi sempat memulihkan arus pelayaran, tetapi tidak
-bertahan lama. Memorandum Islamabad pada 17--18 Juni 2026 membuka
-kembali Selat Hormuz, dan lalu lintas tanker kembali ke kisaran normal,
-yaitu 30--40 kapal per hari, pada akhir Juni. Namun, gencatan senjata
-berakhir pada pertengahan Juli 2026, ketika Iran kembali menyerang kapal
-tanker dan AS kembali memberlakukan sanksi minyak serta blokade laut
-terhadap Iran. Risiko kemudian meluas ke luar Selat Hormuz. Kelompok
-Houthi menyerang kapal kargo di Bab el-Mandeb pada 12 Agustus 2026, yang
-menewaskan satu warga negara Indonesia (WNI). Selain itu, serangan
-\emph{drone} pada 11 September 2026 mengenai Pipa East-West, jalur
-ekspor Arab Saudi yang menghindari Selat Hormuz. Dengan demikian,
-gangguan pasokan tidak lagi terbatas pada satu titik, tetapi juga
-mencakup jalur Laut Merah dan jalur alternatifnya.
+Pemulihan ekspor energi Timur Tengah hingga Oktober 2026 belum
+sepenuhnya meredakan tekanan terhadap pasar minyak global. Berdasarkan
+laporan International Energy Agency (IEA), ekspor minyak Timur Tengah
+mencapai 18,4 juta barel per hari, atau masih 26\% di bawah level
+sebelum konflik (Gambar \ref{fig:g03}). Ekspor minyak mentah telah
+mencapai 15 juta barel per hari atau 82\% dari level sebelum konflik,
+sedangkan ekspor produk minyak dan liquefied petroleum gas (LPG) baru
+mencapai sekitar separuh. Pemulihan yang belum merata tersebut terjadi
+ketika persediaan minyak global masih 462 juta barel lebih rendah
+dibandingkan awal konflik, meskipun meningkat 52 juta barel pada Oktober
+2026 (Gambar \ref{fig:g04}). Keterbatasan persediaan meningkatkan
+kerentanan pasar terhadap gangguan pasokan lanjutan, terutama karena
+serangan terhadap fasilitas energi Arab Saudi dan kapal tanker di Selat
+Hormuz masih berlanjut. Risiko keamanan tersebut juga meningkatkan biaya
+pengiriman, dengan premi asuransi risiko perang untuk pelayaran melalui
+Selat Hormuz naik dari 0,25\% nilai kapal sebelum konflik menjadi 3-10\%
+pada Juli 2026. Kombinasi pemulihan pasokan yang belum merata,
+keterbatasan persediaan, dan premi risiko turut mempertahankan harga
+Brent di atas USD100/barel pada September-Oktober 2026.
 
-Memasuki akhir September 2026, ekspor minyak dari Timur Tengah
-diprakirakan telah mendekati level sebelum konflik. Berdasarkan data
-Kpler, Goldman Sachs memperkirakan ekspor minyak kawasan Teluk mencapai
-23,3 mb/d dengan memasukkan estimasi ekspor dari kapal yang mematikan
-sistem pelacakan (\emph{dark exports}). Sementara itu, J.P. Morgan
-mencatat 20,4 mb/d yang hanya berasal dari aliran yang terdeteksi
-melalui \emph{Automatic Identification System} (AIS), dengan cakupan
-negara yang berbeda (Gambar 2). International Energy Agency (IEA)
-memberikan gambaran yang lebih konservatif. Ekspor minyak mentah negara
-Teluk naik 4,4 mb/d menjadi 13,9 mb/d pada September 2026, atau lebih
-dari 75\% level sebelum konflik². Perbedaan besaran ini mencerminkan
-perbedaan cakupan dan metode, tetapi ketiganya menunjukkan arah yang
-sama, yaitu pemulihan pasokan minyak mentah.
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g03-ekspor-me.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g04-persediaan.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{IEA \textit{Oil Market Report} (Februari–November 2026), diolah DEN}
+\caption{Total Ekspor Minyak dari Timur Tengah (Juta Barel per Hari)}\label{fig:g03}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{IEA \textit{Oil Market Report} (Februari–November 2026), diolah DEN}
+\caption{Persediaan Minyak Global (Juta Barel)}\label{fig:g04}
+\end{minipage}
+\fignote{Catatan: Ekspor termasuk jalur pipa alternatif; Oktober 2026 tidak termasuk Oman. Persediaan akhir bulan dihitung dari persediaan Januari 2026 ditambah perubahan stok bulanan.}
+\end{plainfigure}
 
-\begin{quote}
-\textbf{{[}Placeholder Gambar 2 --- Slide 5; letakkan berdampingan
-dengan Gambar 3{]}}\\
-Gambar 2. Estimasi Pemulihan Ekspor Minyak Timur Tengah Berbeda
-Antarlembaga (Juta Barel per Hari)\\
-Sumber: Kpler, Goldman Sachs Global Investment Research, J.P. Morgan
-Commodities Research, diolah DEN.
+Tekanan harga minyak mulai mereda pada November 2026 seiring pemulihan
+pasokan Timur Tengah dan perubahan ekspektasi pasar terhadap arah
+kebijakan AS. Kemenangan Partai Demokrat dalam \emph{midterm election}
+AS, yang memberikan mayoritas di \emph{House} dan \emph{Senate},
+meningkatkan ekspektasi pasar terhadap pembatasan tambahan anggaran
+militer AS untuk konflik Iran. Bersamaan dengan pemulihan pasokan Timur
+Tengah dan peningkatan persediaan minyak mentah AS, harga Brent turun di
+bawah USD95/barel pada November 2026. Perkembangan ini sejalan dengan
+prakiraan IEA bahwa pasar minyak global akan kembali surplus pada
+triwulan IV 2026. Namun, serangan terhadap kapal tanker di Selat Hormuz
+masih berlanjut dan Iran serta AS belum mencapai kesepakatan, sehingga
+risiko gangguan pasokan tetap perlu diantisipasi.
 
-\textbf{{[}Placeholder Gambar 3 --- Slide 6; letakkan berdampingan
-dengan Gambar 2{]}}\\
-Gambar 3. Ekspor Minyak Mentah Telah Pulih, Namun Ekspor Produk Kilang
-Masih Tertinggal (Persen terhadap Rata-rata 2025)\\
-Sumber: Kpler, Goldman Sachs Global Investment Research, J.P. Morgan
-Commodities Research, diolah DEN.
-\end{quote}
+Gangguan pasokan akibat konflik juga telah mengubah struktur perdagangan
+komoditas energi global. Pada Maret-Juli 2026, volume ekspor minyak
+mentah dari negara \emph{Gulf Cooperation Council} (GCC) turun 28\%,
+sedangkan ekspor produk minyak ringan, diesel, LPG, liquefied natural
+gas (LNG), dan sulfur turun lebih dalam, antara 58\% hingga 80\%. AS,
+Kanada, dan Rusia meningkatkan pasokan minyak mentah untuk mengisi
+kekurangan dari GCC, sementara AS dan Kanada menjadi pemasok pengganti
+utama untuk LPG, LNG, dan sulfur. Sebaliknya, keterbatasan pasokan
+minyak mentah bagi kilang di Asia menghambat \emph{shifting} produk
+minyak ringan dan diesel. Kemampuan pemulihan ekspor juga berbeda
+antarnegara GCC. Uni Emirat Arab (UEA) dan Arab Saudi dapat memanfaatkan
+jalur pipa di luar Selat Hormuz, sementara Kuwait dan Qatar masih
+menghadapi gangguan fasilitas produksi serta ketergantungan pada selat
+tersebut. Perbedaan kemampuan substitusi dan pemulihan pasokan
+antarkomoditas tersebut menjadi dasar untuk menganalisis pergeseran
+sumber impor Indonesia pasca konflik.
 
-Namun, pemulihan arus minyak belum diikuti penurunan harga. Harga Brent
-masih berada di sekitar USD 115 per barel pada 27 Oktober 2026³,
-sementara harga fisik North Sea Dated mencapai USD 134 per barel pada
-pertengahan Oktober². Harga yang tetap tinggi ini didorong oleh dua
-sumber risiko. Pertama, kelompok Houthi meningkatkan serangan terhadap
-Arab Saudi sejak awal September, termasuk serangan \emph{drone} terhadap
-lapangan minyak Shaybah. Houthi juga memperluas kendali di pesisir barat
-Yaman yang berdekatan dengan Bab el-Mandeb⁴. Kedua, Iran tetap menyerang
-kapal tanker di sekitar Selat Hormuz, sementara biaya pengapalan masih
-tinggi. Bagi Indonesia, tekanan ini tercermin pada Indonesian Crude
-Price (ICP), yang naik dari USD 89,43 per barel pada Agustus 2026
-menjadi USD 112,81 per barel pada September 2026⁵.
-(\href{https://migas.esdm.go.id/post/Tensi-Geopolitik-Memanas-ICP-September-2026-Melonjak-ke-Angka-US-112-81-per-Barel}{Kementerian
-ESDM})
+Bagi Indonesia, perkembangan tersebut berdampak terhadap ketersediaan
+pasokan dan biaya impor untuk beberapa komoditas energi dan bahan baku
+industri. Indonesia mengimpor USD6,6 miliar dari GCC pada 2025 untuk
+enam komoditas utama, yaitu minyak mentah, produk minyak ringan, diesel,
+LPG, sulfur, dan baja setengah jadi. Komoditas tersebut berperan penting
+bagi perekonomian domestik. LPG merupakan bahan bakar utama untuk
+memasak bagi sebagian besar rumah tangga, sementara bensin dan diesel
+menopang kebutuhan transportasi dan logistik nasional. Di sisi industri,
+sulfur menjadi bahan baku utama \emph{smelter} nikel yang menopang
+hilirisasi dan industri baterai kendaraan listrik. Akibatnya, gangguan
+pasokan atau kenaikan harga komoditas tersebut dapat berdampak langsung
+pada kebutuhan energi rumah tangga, daya saing industri, serta beban
+subsidi dan kompensasi energi dalam Anggaran Pendapatan dan Belanja
+Negara (APBN).
 
-Ke depan, arah harga minyak juga dipengaruhi oleh agenda politik di AS
-dan Israel. AS dan Israel dilaporkan tengah menyusun rencana serangan
-lanjutan terhadap Iran⁴. Presiden AS juga mengisyaratkan serangan dapat
-dilanjutkan setelah pemilu sela (\emph{midterm}) AS pada 3 November
-2026³. Di sisi lain, jalur diplomasi masih terbuka. Pejabat Arab Saudi,
-Pakistan, dan Turki melakukan pembicaraan di Teheran, dan Iran
-menyatakan fleksibel terhadap usulan pembukaan Selat Hormuz dengan imbal
-balik pencabutan blokade AS dalam tujuh hari³. Dengan demikian, risiko
-harga bersifat dua arah, tetapi potensi eskalasi setelah pemilu sela AS
-perlu diantisipasi.
+Pasca konflik, pangsa GCC dalam volume impor Indonesia untuk keenam
+komoditas turun dari 22,6\% pada Maret-Agustus 2025 menjadi 13,6\% pada
+periode yang sama tahun 2026. Namun, total nilai impor keenam komoditas
+dari seluruh negara meningkat 60,6\%, jauh melampaui kenaikan volume
+sebesar 8,5\%, sehingga tekanan terhadap biaya impor tetap tinggi.
+Indonesia mengalihkan sebagian pasokan dari GCC ke AS untuk LPG,
+Singapura dan Malaysia untuk produk minyak ringan dan diesel, Kanada
+untuk sulfur, serta Tiongkok untuk baja setengah jadi. Pergeseran ini
+membantu menjaga ketersediaan pasokan secara agregat, tetapi
+meningkatkan konsentrasi impor pada sejumlah negara pemasok dengan
+risiko yang berbeda. Untuk menganalisis perubahan tersebut, Bagian 2
+membahas profil ekspor GCC, penurunan ekspor tujuh komoditas utama dan
+pergeseran pemasok di pasar global, serta perubahan struktur impor
+Indonesia beserta risiko yang menyertai. Selanjutnya, Bagian 3
+menyajikan kesimpulan dan implikasi kebijakan bagi Indonesia.
 
-Risiko lain yang perlu dicermati adalah menipisnya persediaan produk
-kilang global, terutama diesel. Pemulihan ekspor Timur Tengah tidak
-merata. Ekspor minyak mentah diprakirakan telah melampaui level sebelum
-konflik, tetapi ekspor produk kilang masih sekitar 50\% di bawah
-rata-rata 2025 (Gambar 3). IEA mencatat ekspor produk kilang Timur
-Tengah baru mencapai 1,9 mb/d pada September 2026, jauh di bawah 4,7
-mb/d sebelum konflik. Akibatnya, ketersediaan diesel global berkurang
-1,7 mb/d secara tahunan (\emph{year-on-year}/YoY) pada triwulan III
-2026, dan harga diesel di Singapura sempat melampaui USD 200 per barel
-pada pertengahan September². Persediaan minyak global per akhir
-September 2026 juga tercatat 509 juta barel di bawah level sebelum
-konflik, dengan stok di darat pada level terendah sejak setidaknya 2016
-(Gambar 4). IEA memprakirakan stok diesel belum akan pulih sebelum
-semester II 2027. Kondisi ini menunjukkan bantalan pasokan global
-semakin tipis, sehingga gangguan baru berpotensi berdampak lebih besar
-terhadap harga.
+\section{Pembahasan}\label{pembahasan}
 
-\begin{quote}
-\textbf{{[}Placeholder Gambar 4 --- Slide 8{]}}\\
-Gambar 4. Penarikan Stok Mendorong Tren Penurunan Cadangan Minyak
-Global\\
-Sumber: International Energy Agency (IEA), \emph{Oil Market Report}
-Oktober 2026, diolah DEN.
-\end{quote}
+\subsection{Profil Komoditas Ekspor dari Negara Kawasan Gulf Cooperation
+Council
+(GCC)}\label{profil-komoditas-ekspor-dari-negara-kawasan-gulf-cooperation-council-gcc}
 
-Bagi Indonesia, perkembangan tersebut berdampak melalui jalur harga dan
-jalur pasokan. Dari sisi harga, Indonesia sebagai importir bersih minyak
-menghadapi kenaikan biaya impor energi serta beban subsidi dan
-kompensasi energi. Hal ini terjadi karena ICP September 2026 berada jauh
-di atas asumsi Anggaran Pendapatan dan Belanja Negara (APBN) 2026
-sebesar USD 70 per barel⁶. Dari sisi pasokan, Indonesia merupakan
-importir produk minyak terbesar keempat di dunia, dengan rata-rata 1,14
-mb/d pada November 2025--Februari 2026. Impor \emph{liquefied petroleum
-gas} (LPG) Indonesia juga meningkat 78,5\% pada Maret--Juni 2026 untuk
-menjaga pasokan domestik. Ketergantungan pada produk kilang impor ini
-membuat Indonesia relatif rentan terhadap pengetatan pasar diesel
-global. Oleh karena itu, pergeseran negara asal impor energi Indonesia
-dari negara-negara \emph{Gulf Cooperation Council} (GCC) perlu dipetakan
-untuk menilai ketahanan pasokan dan menyusun langkah antisipasi
-kebijakan ke depan.
+Total ekspor negara-negara GCC mencapai USD998,8 miliar pada 2024,
+dengan struktur yang terkonsentrasi pada dua negara. UEA dan Arab Saudi
+menyumbang tiga perempat dari total ekspor kawasan, masing-masing
+sebesar 44,0\% dan 30,6\%, diikuti oleh Qatar (9,5\%), Kuwait (7,6\%),
+Oman (6,3\%), dan Bahrain (2,0\%). Berdasarkan jenis komoditas, ekspor
+GCC secara umum dapat dikelompokkan ke dalam tiga kategori, yaitu (i)
+minyak mentah dan produk turunannya; (ii) gas dan produk turunannya;
+serta (iii) produk lain-lain. Sepuluh komoditas utama dari ketiga
+kategori tersebut mencakup 71,3\% dari total ekspor GCC (Gambar
+\ref{fig:g05}). Analisis pada bagian ini menggunakan data UN Comtrade
+dari sisi negara GCC sebagai pelapor untuk tahun 2024, mengingat
+sebagian negara GCC, termasuk UEA dan Qatar, belum melaporkan data
+ekspor 2025 pada UN Comtrade.
 
-\subsection{1.2 Pentingnya bagi
-Indonesia}\label{pentingnya-bagi-indonesia}
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.8cm,keepaspectratio]{fig/g05-komoditas-gcc.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.8cm,keepaspectratio]{fig/g06-tujuan-gcc.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{UN Comtrade dan Trade Map, diolah DEN}
+\caption{Komoditas Ekspor Utama GCC, 2024 (USD Miliar)}\label{fig:g05}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{UN Comtrade dan Trade Map, diolah DEN}
+\caption{Negara Tujuan Ekspor GCC, 2024: Sepuluh Terbesar dan Indonesia (Persen dari Total Ekspor)}\label{fig:g06}
+\end{minipage}
+\fignote{Catatan: Kode HS 999999 diperlakukan sebagai minyak mentah Arab Saudi. Butana, sulfur, dan baja setengah jadi ditambahkan karena dibahas dalam naskah, meskipun di luar sepuluh besar. Area Nes = ekspor yang negara tujuannya tidak tercatat.}
+\end{plainfigure}
 
-\begin{itemize}
-\tightlist
-\item
-  Lima impor utama Indonesia dari GCC pada 2025 adalah produk minyak,
-  minyak mentah, belerang, propana, dan butana, dengan nilai total
-  sekitar USD 5,9 miliar.
-\end{itemize}
+Kategori minyak mentah dan produk turunannya merupakan kelompok ekspor
+terbesar, dengan nilai USD495,8 miliar atau 49,6\% dari total ekspor GCC
+pada 2024. Kategori ini terdiri atas empat kode \emph{Harmonized System}
+(HS). Ekspor minyak mentah GCC (gabungan kode HS 999999 dan 270900)
+mencapai USD398,2 miliar pada 2024. Arab Saudi merupakan eksportir
+terbesar dengan pangsa 56,2\%, diikuti oleh UEA (19,9\%), Kuwait
+(8,9\%), Oman (8,1\%), dan Qatar (6,8\%). Ekspor minyak mentah tersebut
+terutama dikirim ke Asia, yaitu Tiongkok (15,3\%), India (7,9\%), Jepang
+(7,7\%), dan Korea Selatan (7,0\%), sedangkan sebagian besar sisanya
+tercatat ke kawasan yang tidak teridentifikasi (\emph{Area Nes}).
+Sementara itu, ekspor minyak mentah GCC ke Indonesia tercatat USD2,9
+miliar atau 0,7\% dari total ekspor minyak mentah GCC. Pasokan minyak
+mentah dari GCC relatif sulit digantikan dalam jangka pendek karena
+sejumlah kilang di Asia memiliki konfigurasi pengolahan yang sesuai
+dengan karakteristik minyak mentah Timur Tengah, terutama jenis
+\emph{medium-heavy sour}.
 
-\section{II. PERKEMBANGAN DAN DAMPAK}\label{ii.-perkembangan-dan-dampak}
+Pada produk kilang, produk minyak ringan (kode HS 271012) bernilai
+USD87,6 miliar dengan eksportir utama UEA (46,4\%) dan Kuwait (34,0\%),
+serta tujuan utama Oman (3,3\%), Tiongkok (3,1\%), dan Korea Selatan
+(2,2\%). Ekspor produk ini ke Indonesia tercatat sebesar USD319 juta,
+atau 0,4\% dari total ekspor produk minyak ringan GCC. Sementara itu,
+kode HS 271000 (produk olahan minyak lainnya) bernilai USD10,0 miliar
+dan seluruhnya berasal dari Oman. Meskipun nilai ekspor produk kilang
+lebih kecil dibandingkan minyak mentah, produk tersebut berperan penting
+dalam memenuhi kebutuhan BBM dan bahan baku industri petrokimia,
+termasuk nafta untuk produksi plastik. Dari sisi negara tujuan yang
+teridentifikasi, GCC terutama mengekspor minyak mentah dan produk kilang
+ke pasar Asia, khususnya Tiongkok, Jepang, Korea Selatan, dan India.
 
-\subsection{2.1 Penurunan Ekspor Energi
-GCC}\label{penurunan-ekspor-energi-gcc}
+Data ekspor minyak GCC memiliki dua keterbatasan yang perlu
+diperhatikan. Pertama, Arab Saudi mencatat 73,3\% dari total nilai
+ekspor pada kode HS 999999 yang tidak merinci jenis komoditas. Mengingat
+Arab Saudi merupakan eksportir minyak mentah terbesar di GCC, sebagian
+nilai ekspor tersebut kemungkinan mencakup minyak mentah. Kedua,
+sebagian besar negara tujuan ekspor tidak teridentifikasi (Area Nes),
+mencakup 73\% ekspor minyak mentah, 82\% produk minyak ringan, dan
+seluruh produk olahan minyak lain. Kondisi ini antara lain terjadi
+karena pedagang (trader) dapat menjual kembali kargo selama pengiriman,
+sehingga negara tujuan akhir belum diketahui pada saat pelaporan. Oleh
+karena itu, pangsa negara tujuan yang tercatat belum mencerminkan
+keseluruhan distribusi ekspor minyak GCC.
 
-\begin{itemize}
-\tightlist
-\item
-  Ekspor minyak mentah GCC turun 47,9\%, sedangkan ekspor LPG GCC turun
-  79,8\%.
-\item
-  Ekspor LNG GCC hanya berasal dari Qatar.
-\item
-  Neraca kilang GCC negatif. Ekspor dari Amerika Serikat dan Rusia
-  meningkat dan menggantikan sebagian ekspor GCC.
-\end{itemize}
+Ekspor gas dan produk turunan GCC mencapai USD67,5 miliar atau 6,8\%
+dari total ekspor pada 2024, yang terdiri atas LNG dan LPG. Ekspor LNG
+yang dilaporkan GCC seluruhnya berasal dari Qatar, dengan nilai USD56,9
+miliar. Negara tujuan ekspor LNG relatif lebih tersebar dibandingkan
+minyak, terutama Tiongkok (18,8\%), Korea Selatan (17,9\%), dan India
+(16,1\%). Sementara itu, ekspor LPG, yang mencakup propana dan butana,
+mencapai USD10,6 miliar dan terutama berasal dari UEA (64,5\%) dan
+Kuwait (34,0\%). Kedua komoditas tersebut berperan penting bagi
+kebutuhan energi Asia, dengan LNG sebagai bahan bakar pembangkit listrik
+dan industri, serta LPG untuk kebutuhan rumah tangga. Ketergantungan
+pada pengiriman laut juga membuat ekspor LNG dan LPG rentan terhadap
+gangguan pelayaran di Selat Hormuz. Di luar komoditas energi, ekspor
+produk lain mencapai USD150,0 miliar atau 15,0\% dari total ekspor GCC,
+dengan kontribusi UEA sebesar 94,2\%. Komoditas utama mencakup emas
+nonmoneter, telepon pintar, dan suku cadang mesin pesawat, sejalan
+dengan peran UEA sebagai pusat perdagangan regional.
 
-\subsection{2.2 Pergeseran Negara Asal Impor per
-Komoditas}\label{pergeseran-negara-asal-impor-per-komoditas}
+Selain sepuluh komoditas ekspor utama, GCC juga memasok sulfur (kode HS
+250300) dan baja setengah jadi (kode HS 720712) yang menjadi bahan baku
+penting bagi industri Indonesia. Ekspor sulfur GCC mencapai USD2,5
+miliar pada 2024, terutama berasal dari UEA (42,9\%), Arab Saudi
+(21,6\%), dan Qatar (18,6\%). Negara tujuan utama mencakup Republik
+Demokratik Kongo (21,7\%), Tiongkok (21,6\%), Maroko (17,3\%), dan
+Indonesia (13,6\%). Sementara itu, ekspor baja setengah jadi mencapai
+USD828 juta dan didominasi oleh Oman (75,9\%) serta Arab Saudi (19,5\%).
+Indonesia merupakan negara tujuan terbesar dengan pangsa 34,1\%, diikuti
+Thailand (25,5\%) dan Turki (18,0\%). Meskipun nilai ekspor kedua
+komoditas relatif kecil dibandingkan energi, posisi Indonesia sebagai
+salah satu pembeli utama menunjukkan peran penting GCC dalam memasok
+bahan baku industri domestik, terutama untuk hilirisasi nikel dan
+industri baja.
 
-\subsubsection{Minyak Mentah}\label{minyak-mentah}
+Berdasarkan komposisi ekspor, sebagian besar negara GCC masih bergantung
+pada komoditas energi. Minyak mentah menyumbang porsi terbesar ekspor
+Arab Saudi, sementara minyak mentah dan produk minyak ringan mencakup
+86,0\% ekspor Kuwait, serta LNG mencapai 59,9\% ekspor Qatar. Ekspor
+Oman juga didominasi oleh minyak mentah dan produk olahan minyak,
+sedangkan Bahrain terutama mengandalkan produk minyak ringan.
+Sebaliknya, UEA memiliki struktur ekspor yang lebih beragam, dengan
+pangsa minyak mentah (18,0\%) dan emas (17,6\%) yang relatif seimbang.
 
-\begin{itemize}
-\tightlist
-\item
-  Nigeria dan Angola tetap menjadi negara asal utama impor Indonesia.
-\item
-  Porsi GCC turun dari 18\% menjadi 15\%, terutama karena impor dari
-  Arab Saudi turun dari 18\% menjadi 13\%.
-\end{itemize}
+Dari sisi negara tujuan yang teridentifikasi, Asia merupakan pasar utama
+ekspor GCC, terutama untuk komoditas energi. Tiongkok dan India menjadi
+negara tujuan terbesar dengan nilai ekspor masing-masing USD88,5 miliar
+(8,9\%) dan USD83,1 miliar (8,3\%) pada 2024, diikuti Korea Selatan
+sebesar USD42,8 miliar (4,3\%) (Gambar \ref{fig:g06}). Ekspor GCC ke
+Indonesia tercatat USD5,0 miliar atau 0,5\% dari total ekspor kawasan,
+lebih rendah dibandingkan data impor Indonesia akibat perbedaan tahun
+pelaporan, negara pelapor, dan pencatatan ekspor ke Area Nes yang
+mencapai 16\% dari total ekspor GCC. Besarnya peran minyak dalam
+perdagangan GCC serta ketergantungan sejumlah negara pada Selat Hormuz
+membuat gangguan pelayaran berisiko menghambat pasokan energi ke pasar
+Asia, termasuk Indonesia.
 
-\subsubsection{Produk Minyak Selain
-Diesel}\label{produk-minyak-selain-diesel}
+\subsection{Penurunan Ekspor Komoditas Utama dari GCC dan Pergeseran
+Pemasok
+Global}\label{penurunan-ekspor-komoditas-utama-dari-gcc-dan-pergeseran-pemasok-global}
 
-\begin{itemize}
-\tightlist
-\item
-  Porsi GCC turun dari 15\% menjadi 7\%.
-\item
-  Sebanyak 82\% impor berasal dari Singapura (55\%) dan Malaysia (27\%).
-\item
-  Impor dari Mesir dan Oman meningkat.
-\end{itemize}
+\subsubsection{Penurunan Ekspor Minyak Mentah dari
+GCC}\label{penurunan-ekspor-minyak-mentah-dari-gcc}
 
-\subsubsection{Diesel}\label{diesel}
+Pasca konflik, volume ekspor minyak mentah (kode HS 270900) dunia turun
+10,2\% pada Maret-Juli 2026 dibandingkan periode yang sama tahun
+sebelumnya. Penurunan terbesar berasal dari GCC, dengan total volume
+ekspor turun 28\% (Gambar \ref{fig:g07}). Penurunan ekspor GCC terutama
+berasal dari Arab Saudi, yang mencatat penurunan volume sebesar 32,1\%,
+diikuti Kuwait dan Qatar dengan penurunan masing-masing sebesar 55,5\%
+dan 74\%. Kuwait dan Qatar mengalami penurunan lebih dalam karena hampir
+seluruh ekspor bergantung pada Selat Hormuz. Sebaliknya, Arab Saudi dan
+UEA dapat mengalihkan sebagian ekspor melalui jalur pipa alternatif,
+sehingga penurunan volume ekspor UEA relatif lebih terbatas, sebesar
+25\%.
 
-\begin{itemize}
-\tightlist
-\item
-  Malaysia menggantikan Singapura sebagai negara asal impor terbesar:
-  porsinya naik dari 24\% menjadi 36\%, sementara porsi Singapura turun
-  dari 42\% menjadi 27\%.
-\item
-  Porsi GCC kecil dan turun dari 2,5\% menjadi 1,3\%.
-\end{itemize}
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g07-minyak-mentah-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g08-minyak-mentah-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Perubahan Volume Ekspor Minyak Mentah per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g07}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Pangsa Volume Ekspor Minyak Mentah Dunia per Negara (Persen)}\label{fig:g08}
+\end{minipage}
+\fignote{Catatan: Kode HS 270900. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. * = estimasi data mirror (impor yang dilaporkan negara mitra, dibagi harga acuan). Negara yang ditampilkan: dunia, GCC, negara yang dibahas dalam naskah, serta negara dengan kontribusi terhadap perubahan volume ekspor dunia minimal ±2 poin persentase dan pangsa Mar–Jul 2025 minimal 0,5\%. Pangsa berdasarkan panel JODI; GCC hanya mencakup Arab Saudi, Kuwait, dan Bahrain karena negara GCC lainnya tidak melaporkan ke JODI.}
+\end{plainfigure}
 
-\subsubsection{LPG (Propana dan Butana)}\label{lpg-propana-dan-butana}
+Arab Saudi mengoperasikan Pipa East-West untuk mengalirkan minyak mentah
+dari wilayah timur ke Pelabuhan Yanbu di Laut Merah. Pipa tersebut
+memiliki kapasitas 7 juta barel per hari, tetapi sekitar 2 juta barel
+per hari digunakan untuk memasok kilang Aramco di pesisir Laut Merah.
+Sementara itu, UEA mengoperasikan Abu Dhabi \emph{Crude Oil Pipeline}
+(ADCOP) berkapasitas 1,5-1,8 juta barel per hari menuju Pelabuhan
+Fujairah di luar Selat Hormuz. Secara keseluruhan, kapasitas ekspor
+efektif melalui kedua jalur pipa diprakirakan mencapai 3,5-5,5 juta
+barel per hari, kurang dari separuh volume ekspor minyak mentah GCC pada
+2025 sebesar 12,2 juta barel per hari. Dengan kapasitas tersebut, jalur
+pipa alternatif hanya mampu menggantikan sebagian ekspor minyak mentah
+melalui Selat Hormuz.
 
-\begin{itemize}
-\tightlist
-\item
-  Porsi GCC turun dari sekitar 29\% menjadi 4--6\%, dan impor dari Qatar
-  berhenti.
-\item
-  Saat ini, 86--91\% impor LPG Indonesia berasal dari Amerika Serikat.
-\end{itemize}
+Sejumlah negara di luar GCC meningkatkan ekspor minyak mentah untuk
+mengisi kekurangan pasokan, terutama AS, Kanada, Norwegia, dan Rusia.
+Volume ekspor AS meningkat 25,5\%, sehingga AS menggantikan Arab Saudi
+sebagai eksportir minyak mentah terbesar, dengan ekspor mencapai 5,73
+juta barel per hari pada Mei 2026 (Gambar \ref{fig:g08}). Peningkatan
+tersebut didukung oleh pertumbuhan produksi minyak serpih (\emph{shale
+oil}). Kanada dan Norwegia juga meningkatkan volume ekspor masing-masing
+sebesar 7,8\% dan 6,1\%. Kanada memanfaatkan Pipa Trans Mountain
+berkapasitas 890 ribu barel per hari untuk menyalurkan minyak ke
+pelabuhan di pesisir barat sebelum dikirim ke Asia. Sementara itu,
+volume ekspor Rusia meningkat 12\%, terutama seiring kenaikan pembelian
+India menjadi lebih dari 2 juta barel per hari pada April 2026. Namun,
+tambahan ekspor dari negara-negara tersebut belum mampu menutup
+kekurangan pasokan GCC, sehingga volume ekspor minyak mentah dunia pada
+Maret-Juli 2026 masih 10,2\% lebih rendah dibandingkan periode yang sama
+tahun sebelumnya.
 
-\subsubsection{LNG di Negara Pembanding}\label{lng-di-negara-pembanding}
+Secara keseluruhan, UEA memiliki kesiapan lebih tinggi dibandingkan
+negara GCC lain untuk kembali meningkatkan ekspor minyak mentah.
+Produksi minyak mentah UEA mencapai 4,01 juta barel per hari pada
+Oktober 2026, atau 26,6\% di atas rata-rata 2025. Pemulihan tersebut
+didukung oleh keberadaan jalur pipa ADCOP menuju Fujairah serta
+keputusan UEA keluar dari OPEC sejak 1 Mei 2026, sehingga tidak lagi
+terikat pada kuota produksi. Arab Saudi juga menunjukkan pemulihan,
+dengan produksi mencapai 9,19 juta barel per hari pada Oktober 2026,
+atau hanya 2,9\% di bawah rata-rata 2025. Aliran minyak melalui Pipa
+East-West juga kembali mencapai 5,8 juta barel per hari pada awal
+Oktober setelah mengalami gangguan akibat serangan drone pada September
+2026. Sebaliknya, Kuwait menghadapi hambatan lebih besar karena tidak
+memiliki jalur ekspor alternatif di luar Selat Hormuz, dengan produksi
+minyak mentah pada Oktober 2026 masih 19,3\% di bawah rata-rata 2025.
+Secara keseluruhan, ekspor minyak mentah Timur Tengah telah mencapai 15
+juta barel per hari pada Oktober 2026, atau 82\% dari level sebelum
+konflik. Namun, risiko keamanan pelayaran di Selat Hormuz masih
+membatasi pemulihan ekspor kawasan.
 
-\begin{itemize}
-\tightlist
-\item
-  Porsi Qatar turun tajam di seluruh negara pembanding.
-\item
-  \textbf{Tiongkok:} porsi Qatar turun dari 28\% menjadi 6\%; impor dari
-  Australia dan Malaysia meningkat.
-\item
-  \textbf{India:} porsi Qatar turun dari 46\% menjadi 3\%; Amerika
-  Serikat menjadi negara asal impor terbesar.
-\item
-  \textbf{Singapura:} porsi Qatar turun dari 47\% menjadi 0\%; Australia
-  menjadi negara asal impor terbesar dengan porsi 49\%.
-\end{itemize}
+\subsubsection{Penurunan Ekspor Produk Minyak Ringan dari
+GCC}\label{penurunan-ekspor-produk-minyak-ringan-dari-gcc}
 
-\subsection{2.3 Perbandingan dengan Negara
-Lain}\label{perbandingan-dengan-negara-lain}
+Pada Maret-Juli 2026, volume ekspor produk minyak ringan dunia (kode HS
+271012), yang mencakup bensin dan nafta, turun 8,2\% dibandingkan
+periode yang sama tahun sebelumnya, sementara ekspor GCC turun lebih
+dalam sebesar 67\% (Gambar \ref{fig:g09}). UEA dan Qatar masing-masing
+mencatat penurunan sebesar 82\%, diikuti Bahrain (71,5\%) dan Kuwait
+(44,0\%). Penurunan tersebut terutama disebabkan oleh gangguan operasi
+kilang akibat serangan, termasuk Kilang Ruwais di UEA berkapasitas 922
+ribu barel per hari yang berhenti beroperasi setelah serangan drone pada
+10 Maret 2026. Selain itu, jalur pipa alternatif yang sebagian besar
+hanya mengalirkan minyak mentah membatasi kemampuan GCC untuk
+mengalihkan ekspor produk kilang. Di luar GCC, Tiongkok mencatat
+penurunan volume ekspor sebesar 73,7\% setelah pemerintah menghentikan
+ekspor produk BBM sejak 4 Maret 2026 untuk menjaga pasokan domestik.
+Rusia juga mengalami penurunan sebesar 17\%, terutama akibat serangan
+drone Ukraina terhadap sejumlah kilang minyak.
 
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Tiongkok:} volume impor turun, termasuk impor minyak mentah
-  sebesar 22\%. Impor dari Rusia dan Brasil meningkat.
-\item
-  \textbf{India:} porsi Irak dalam impor minyak mentah turun dari 19\%
-  menjadi 3\%, dan impor LPG turun 58,6\%.
-\item
-  \textbf{Australia:} porsi GCC pada impor energi di bawah 3\%.
-  Pergeseran terutama terjadi pada urea dan aluminium.
-\item
-  \textbf{Singapura:} porsi GCC dalam impor minyak mentah turun dari
-  66\% menjadi 54\%.
-\end{itemize}
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g09-produk-ringan-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g10-produk-ringan-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Perubahan Volume Ekspor Produk Minyak Ringan per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g09}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Pangsa Volume Ekspor Produk Minyak Ringan Dunia per Negara (Persen)}\label{fig:g10}
+\end{minipage}
+\fignote{Catatan: Kode HS 271012. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. * = estimasi data mirror (impor yang dilaporkan negara mitra, dibagi harga acuan). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g07}. Pangsa berdasarkan panel JODI; GCC hanya mencakup Arab Saudi, Kuwait, dan Bahrain karena negara GCC lainnya tidak melaporkan ke JODI.}
+\end{plainfigure}
 
-\subsection{2.4 Risiko ke Depan}\label{risiko-ke-depan}
+Berbeda dengan minyak mentah, negara pemasok alternatif belum mampu
+menggantikan penurunan ekspor produk minyak ringan dari GCC secara
+signifikan. Singapura, Belanda, dan AS hanya mencatat kenaikan volume
+ekspor masing-masing sebesar 5,1\%, 3,4\%, dan 2,7\%. Kemampuan kilang
+di luar Timur Tengah untuk meningkatkan produksi juga terbatas karena
+kenaikan biaya minyak mentah dan pengiriman menekan margin pengolahan.
+Akibatnya, tambahan pasokan dari negara alternatif belum cukup untuk
+mengimbangi penurunan ekspor GCC, Tiongkok, dan Rusia, sehingga ekspor
+produk minyak ringan dunia masih mengalami kontraksi. Meskipun demikian,
+Belanda dan AS menjadi dua eksportir terbesar (Gambar \ref{fig:g10}),
+didukung oleh peran Pelabuhan Rotterdam sebagai pusat penyimpanan dan
+perdagangan BBM di Eropa serta kapasitas kilang dan ketersediaan minyak
+mentah yang besar di AS.
 
-\begin{itemize}
-\tightlist
-\item
-  Serangan Houthi di Laut Merah.
-\item
-  Gencatan senjata yang belum stabil.
-\item
-  Cadangan minyak global yang menurun.
-\end{itemize}
+Dari sisi pemulihan, UEA menunjukkan perkembangan paling cepat
+dibandingkan negara GCC lain. Kilang Ruwais kembali beroperasi penuh
+pada awal Agustus 2026, sementara Abu Dhabi National Oil Company (ADNOC)
+telah memulihkan ekspor produk BBM hingga 70\% dari level sebelum
+konflik. Sebaliknya, Arab Saudi masih menghadapi gangguan produksi
+akibat serangan terhadap fasilitas kilang. Kilang Jazan berkapasitas 400
+ribu barel per hari sempat berhenti beroperasi sejak akhir Juli 2026,
+sementara serangan rudal mengenai Kilang Ras Tanura berkapasitas 550
+ribu barel per hari pada akhir Oktober 2026. Kuwait menghadapi hambatan
+lebih besar karena serangan dan gangguan operasional menghambat kegiatan
+dua kilang utama, yaitu Mina Al-Ahmadi dan Al-Zour, sejak Maret 2026.
+Secara keseluruhan, ekspor produk minyak Timur Tengah pada Oktober 2026
+baru mencapai sekitar separuh dari level sebelum konflik sebesar 4,7
+juta barel per hari. Persediaan produk minyak ringan di Fujairah, pusat
+penyimpanan utama UEA di luar Selat Hormuz, juga masih 3,38 juta barel
+lebih rendah dibandingkan tahun sebelumnya pada awal November 2026.
+Dengan pemulihan kapasitas kilang yang belum merata, World Bank
+memprakirakan kegiatan pengolahan minyak di Timur Tengah baru kembali ke
+level sebelum konflik pada triwulan II 2027.
 
-\section{III. PENUTUP}\label{iii.-penutup}
+\subsubsection{Penurunan Ekspor Diesel dari
+GCC}\label{penurunan-ekspor-diesel-dari-gcc}
 
-\subsection{3.1 Kesimpulan}\label{kesimpulan}
+Volume ekspor diesel dunia (kode HS 271019) turun 7,4\% pasca konflik,
+sementara ekspor GCC turun lebih dalam sebesar 58\% (Gambar
+\ref{fig:g11}). Penurunan tersebut terutama berasal dari Kuwait
+(53,1\%), Arab Saudi (31,6\%), dan UEA (75\%). Kuwait menghadapi
+gangguan pada dua kilang utama, yaitu Kilang Mina Al-Ahmadi berkapasitas
+450 ribu barel per hari yang terkena serangan drone pada awal April
+2026, serta Kilang Al-Zour yang menghentikan operasi salah satu unit
+pengolahan minyak mentah berkapasitas 205 ribu barel per hari sejak 13
+Maret 2026. Di luar GCC, Tiongkok mencatat penurunan volume ekspor
+terbesar sebesar 54,6\% akibat kebijakan pemerintah untuk menghentikan
+ekspor BBM.
 
-\begin{itemize}
-\tightlist
-\item
-  Volume impor energi Indonesia relatif stabil, tetapi porsi GCC turun
-  pada semua komoditas utama.
-\item
-  Negara asal impor semakin terkonsentrasi: Amerika Serikat untuk LPG,
-  serta Singapura dan Malaysia untuk bahan bakar minyak.
-\item
-  Dibandingkan Tiongkok dan India, dampak terhadap Indonesia relatif
-  lebih kecil.
-\end{itemize}
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g11-diesel-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g12-diesel-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Perubahan Volume Ekspor Diesel per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g11}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Pangsa Volume Ekspor Diesel Dunia per Negara (Persen)}\label{fig:g12}
+\end{minipage}
+\fignote{Catatan: Kode HS 271019. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. * = estimasi data mirror (impor yang dilaporkan negara mitra, dibagi harga acuan). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g07}. Pangsa berdasarkan panel JODI; GCC hanya mencakup Arab Saudi, Kuwait, dan Bahrain karena negara GCC lainnya tidak melaporkan ke JODI.}
+\end{plainfigure}
 
-\subsection{3.2 Hal yang Perlu Dipantau}\label{hal-yang-perlu-dipantau}
+AS, Belanda, dan Kanada menjadi pemasok utama yang mengisi kekurangan
+pasokan diesel dari GCC. Volume ekspor AS meningkat 25,3\%, sehingga
+pangsa pasar naik dari 15,2\% menjadi 20,6\% (Gambar \ref{fig:g12}).
+Peningkatan tersebut didukung oleh kebijakan pemerintah AS yang tetap
+mengizinkan ekspor BBM meskipun harga domestik meningkat, sehingga
+ekspor produk BBM AS mencapai rekor tertinggi pada awal Mei 2026.
+Belanda dan Kanada juga mencatat kenaikan volume ekspor masing-masing
+sebesar 16,1\% dan 33,6\%. Sementara itu, Arab Saudi turun dari
+eksportir terbesar kedua ke peringkat keempat. Namun, tambahan pasokan
+dari negara alternatif belum mampu menutup kekurangan pasokan GCC,
+sehingga volume ekspor diesel dunia masih berada di bawah periode yang
+sama tahun sebelumnya.
 
-\begin{itemize}
-\tightlist
-\item
-  Arus kapal di Selat Hormuz dan Bab el-Mandeb.
-\item
-  Perkembangan harga minyak.
-\item
-  Perkembangan negosiasi AS--Iran.
-\end{itemize}
+UEA memiliki kesiapan lebih tinggi dibandingkan negara GCC lain seiring
+pemulihan operasi Kilang Ruwais dan peningkatan ekspor diesel oleh Abu
+Dhabi National Oil Company (ADNOC). Arab Saudi juga memiliki jalur
+ekspor melalui kilang di pesisir Laut Merah yang tidak bergantung pada
+Selat Hormuz, termasuk Kilang Samref di Yanbu berkapasitas 400 ribu
+barel per hari. Namun, gangguan operasi Kilang Jazan dan Ras Tanura
+masih membatasi kapasitas pengolahan Arab Saudi. Sebaliknya, Kuwait
+menghadapi hambatan lebih besar setelah gangguan listrik pada 18 Juli
+2026 kembali menghentikan sebagian operasi Kilang Al-Zour, sementara
+seluruh ekspor tetap bergantung pada Selat Hormuz. Keterbatasan pasokan
+juga tercermin pada persediaan diesel dan bahan bakar sejenis di
+Fujairah yang pada awal November 2026 masih 0,98 juta barel lebih rendah
+dibandingkan tahun sebelumnya. Kondisi tersebut menunjukkan bahwa
+pemulihan pasokan diesel GCC masih menghadapi kendala produksi dan
+distribusi, sehingga pasokan berpotensi tetap terbatas dalam beberapa
+bulan ke depan.
+
+\subsubsection{Penurunan Ekspor LPG dari
+GCC}\label{penurunan-ekspor-lpg-dari-gcc}
+
+Berbeda dengan produk minyak, volume ekspor LPG dunia (kode HS 271112
+dan 271113) meningkat 1,4\% pasca konflik, meskipun ekspor GCC turun
+61\% (Gambar \ref{fig:g13}). Penurunan terbesar di GCC terjadi pada
+Qatar (81,9\%), diikuti Kuwait (52,2\%) dan Oman (32,8\%). Penurunan
+tersebut terutama disebabkan oleh gangguan fasilitas gas di Timur
+Tengah, termasuk kompleks Ras Laffan di Qatar yang terkena serangan
+rudal pada pertengahan Maret 2026. Serangan tersebut mendorong
+QatarEnergy menyatakan keadaan kahar (force majeure) karena tidak dapat
+memenuhi kewajiban kontrak akibat kondisi di luar kendali perusahaan.
+Selain itu, keterbatasan jalur ekspor alternatif semakin menghambat
+distribusi LPG karena jalur pipa yang tersedia tidak dapat digunakan
+untuk mengalirkan komoditas tersebut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g13-lpg-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g14-lpg-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\caption{Perubahan Volume Ekspor LPG per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g13}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\caption{Pangsa Volume Ekspor LPG Dunia per Negara (Persen)}\label{fig:g14}
+\end{minipage}
+\fignote{Catatan: Kode HS 271112 dan 271113. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. Angka negara GCC berasal dari data mirror (impor yang dilaporkan negara mitra). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g07}. Pangsa berdasarkan negara yang datanya tersedia pada bulan yang sama di kedua periode.}
+\end{plainfigure}
+
+AS menjadi pemasok utama yang mengisi kekurangan pasokan LPG dari GCC.
+Volume ekspor AS meningkat 17,6\%, sehingga pangsa pasar naik dari
+58,4\% menjadi 67,7\% (Gambar \ref{fig:g14}). Peningkatan tersebut
+didukung oleh produksi gas serpih (shale gas) yang besar, sehingga AS
+mampu memenuhi tambahan permintaan dari negara importir Asia, termasuk
+India yang mulai mengalihkan pembelian propana dari Timur Tengah.
+Kanada, Argentina, dan Norwegia juga mencatat kenaikan volume ekspor
+masing-masing sebesar 20,7\%, 64,2\%, dan 8,3\%. Kanada memiliki
+keunggulan geografis karena terminal ekspor di pesisir barat
+memungkinkan pengiriman ke Asia dalam waktu kurang dari 10 hari,
+dibandingkan sekitar 25 hari dari pesisir selatan AS. Dengan peningkatan
+tersebut, Kanada naik menjadi eksportir LPG terbesar kedua, sementara
+Qatar turun dari peringkat kedua ke peringkat kesembilan. Berbeda dengan
+produk minyak, tambahan pasokan dari negara alternatif mampu menutup
+penurunan ekspor GCC, sehingga volume ekspor LPG dunia tetap meningkat.
+
+Dari sisi pemulihan, UEA memiliki prospek lebih baik dibandingkan Qatar.
+ADNOC Gas mencatat pemulihan volume ekspor pada triwulan III 2026 dan
+tengah mengkaji jalur pengiriman melalui Fujairah untuk mengurangi
+ketergantungan pada Selat Hormuz. Sebaliknya, kerusakan fasilitas gas di
+Ras Laffan masih menghambat pemulihan ekspor Qatar. Secara keseluruhan,
+ekspor LPG Timur Tengah pada Oktober 2026 baru mencapai sekitar separuh
+dari level sebelum konflik sebesar 1,5 juta barel per hari. Keterbatasan
+pemulihan tersebut berpotensi mempertahankan dominasi AS sebagai pemasok
+LPG utama di pasar global.
+
+\subsubsection{Penurunan Ekspor LNG dari
+GCC}\label{penurunan-ekspor-lng-dari-gcc}
+
+Volume ekspor LNG dunia (kode HS 271111) turun 16,8\% pasca konflik,
+sementara ekspor GCC mengalami penurunan lebih dalam sebesar 65,7\%
+(Gambar \ref{fig:g15}). Penurunan tersebut terutama berasal dari Qatar
+(82,0\%) dan UEA (39,0\%). Qatar mengalami penurunan terbesar akibat
+terhentinya produksi di kompleks Ras Laffan sejak Maret 2026, sementara
+seluruh ekspor LNG Qatar bergantung pada pelayaran melalui Selat Hormuz.
+Akibatnya, pangsa Qatar dalam ekspor LNG dunia turun dari 29,8\% menjadi
+6,4\% (Gambar \ref{fig:g16}).
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g15-lng-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g16-lng-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Perubahan Volume Ekspor LNG per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g15}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\caption{Pangsa Volume Ekspor LNG Dunia per Negara (Persen)}\label{fig:g16}
+\end{minipage}
+\fignote{Catatan: Kode HS 271111. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. * = estimasi data mirror (impor yang dilaporkan negara mitra, dibagi harga acuan). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g07}. Kanada (+1.385,4\%) tidak ditampilkan karena basis 2025 sangat kecil. Pangsa berdasarkan panel JODI; GCC hanya mencakup Qatar karena negara GCC lainnya tidak melaporkan ke JODI.}
+\end{plainfigure}
+
+AS dan Kanada menjadi pemasok utama yang mengisi kekurangan pasokan LNG
+dari GCC. Volume ekspor AS meningkat 13,9\%, sehingga pangsa pasar naik
+dari 32,8\% menjadi 45,0\%. Peningkatan tersebut didukung oleh tambahan
+kapasitas ekspor dari fasilitas Plaquemines LNG, Corpus Christi Stage 3,
+dan Golden Pass LNG yang mulai mengekspor pada April 2026. Sementara
+itu, Kanada naik dari peringkat ke-11 menjadi eksportir terbesar kelima,
+didukung oleh pengoperasian fasilitas LNG Canada di Kitimat berkapasitas
+14 juta ton per tahun sejak pertengahan 2025. Lokasi terminal di pesisir
+barat Kanada juga mempermudah pengiriman LNG ke Asia. Nigeria, Norwegia,
+dan Rusia turut meningkatkan volume ekspor masing-masing sebesar 17,7\%,
+141\%, dan 10\%. Namun, tambahan pasokan dari negara alternatif belum
+mampu menggantikan penurunan ekspor Qatar, sehingga volume ekspor LNG
+dunia masih 16,8\% lebih rendah dibandingkan periode yang sama tahun
+sebelumnya.
+
+UEA memiliki kesiapan lebih tinggi dibandingkan Qatar untuk kembali ke
+kondisi optimal. Pengiriman LNG UEA dari Pulau Das melalui Selat Hormuz
+telah kembali ke level sebelum konflik pada Oktober 2026, sementara
+ADNOC Gas tengah mengkaji jalur ekspor alternatif melalui Fujairah.
+Sebaliknya, serangan rudal Iran merusak 17\% kapasitas ekspor LNG Qatar,
+sehingga QatarEnergy memperpanjang status keadaan kahar (force majeure)
+pada September 2026. Qatar juga menghadapi keterbatasan penyimpanan
+kondensat, yaitu cairan hidrokarbon ringan yang dihasilkan bersamaan
+dengan produksi gas. Keterbatasan tersebut mengharuskan Qatar mengekspor
+kondensat secara berkala untuk menghindari pengurangan produksi gas.
+Dengan berbagai hambatan tersebut, pemulihan ekspor LNG Qatar berpotensi
+berlangsung lebih lambat, sehingga dominasi AS sebagai pemasok LNG
+global dapat semakin kuat.
+
+\subsubsection{Penurunan Ekspor Sulfur dari
+GCC}\label{penurunan-ekspor-sulfur-dari-gcc}
+
+Volume ekspor sulfur dunia (kode HS 250300) turun 21,0\% pasca konflik,
+sementara ekspor GCC yang tercakup dalam data turun lebih dalam sebesar
+80\% (Gambar \ref{fig:g17}). Penurunan terbesar terjadi pada Qatar
+(92,7\%), Kuwait (83,4\%), dan Oman (67,9\%). Penurunan tersebut
+terutama disebabkan oleh gangguan produksi di fasilitas pengolahan
+minyak dan gas yang menghasilkan sulfur sebagai produk sampingan.
+QatarEnergy menghentikan produksi pada 3 Maret 2026, sementara fasilitas
+gas Shah milik ADNOC berkapasitas 4,2 juta ton sulfur per tahun berhenti
+beroperasi setelah serangan drone pada 16 Maret 2026.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g17-sulfur-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g18-sulfur-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\caption{Perubahan Volume Ekspor Sulfur per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g17}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\caption{Pangsa Volume Ekspor Sulfur Dunia per Negara (Persen)}\label{fig:g18}
+\end{minipage}
+\fignote{Catatan: Kode HS 250300. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. Angka negara GCC berasal dari data mirror (impor yang dilaporkan negara mitra). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g07}. Pangsa berdasarkan negara yang datanya tersedia pada bulan yang sama di kedua periode.}
+\end{plainfigure}
+
+AS dan Kanada menjadi pemasok utama yang mengisi kekurangan pasokan
+sulfur dari GCC, dengan kenaikan volume ekspor masing-masing sebesar
+93,4\% dan 35,3\%. Kanada mampu meningkatkan ekspor karena memiliki
+persediaan sulfur dalam jumlah besar, meskipun sebagian besar berada di
+Alberta yang jauh dari pelabuhan. Peningkatan tersebut mendorong pangsa
+Kanada dalam ekspor sulfur dunia naik dari 20,2\% menjadi 34,6\% (Gambar
+\ref{fig:g18}), sementara AS naik dari peringkat kelima menjadi
+eksportir terbesar kedua. Namun, tambahan pasokan dari kedua negara
+belum mampu menutup kekurangan pasokan GCC, sehingga volume ekspor
+sulfur dunia masih mengalami kontraksi sebesar 21,0\%.
+
+UEA dan Kuwait menunjukkan tren perbaikan yang lebih cepat dibandingkan
+Qatar. Kapal pengangkut sulfur dari UEA dan Qatar mulai melintasi Selat
+Hormuz pada pertengahan Oktober 2026, sementara ketiga negara telah
+menetapkan harga kontrak Oktober masing-masing sebesar USD890/ton untuk
+UEA, USD820/ton untuk Kuwait, dan USD835/ton untuk Qatar. Arab Saudi
+juga dapat mengalihkan sebagian ekspor sulfur melalui pelabuhan Yanbu,
+Rabigh, dan Jizan di pesisir Laut Merah tanpa melewati Selat Hormuz.
+Sebaliknya, Qatar masih menghadapi gangguan fasilitas produksi, termasuk
+ledakan di fasilitas gas Barzan pada 21 Juni 2026. Secara keseluruhan,
+produksi sulfur Timur Tengah pada awal Juli 2026 baru mencapai 60-70\%
+dari level sebelum konflik, sehingga pemulihan pasokan sulfur masih
+bergantung pada perbaikan fasilitas pengolahan minyak dan gas serta
+keamanan jalur ekspor.
+
+\subsubsection{Penurunan Ekspor Baja Setengah Jadi dari
+GCC}\label{penurunan-ekspor-baja-setengah-jadi-dari-gcc}
+
+Berbeda dengan komoditas energi, volume ekspor baja setengah jadi jenis
+slab (kode HS 720712), yaitu lempengan baja yang digunakan sebagai bahan
+baku pelat dan lembaran baja, meningkat 30,9\% secara global pasca
+konflik (Gambar \ref{fig:g19}). Sebaliknya, volume ekspor GCC turun 6\%.
+Penurunan tersebut terutama berasal dari Oman, yang mencatat penurunan
+sebesar 34,2\%, tetapi sebagian besar diimbangi oleh peningkatan ekspor
+Arab Saudi. Peningkatan ekspor tersebut juga mendorong Arab Saudi naik
+dari peringkat ke-15 menjadi eksportir terbesar kesembilan dunia.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g19-baja-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g20-baja-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\caption{Perubahan Volume Ekspor Baja Setengah Jadi per Negara, Maret–Juli 2026 (Persen, YoY)}\label{fig:g19}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\caption{Pangsa Volume Ekspor Baja Setengah Jadi Dunia per Negara (Persen)}\label{fig:g20}
+\end{minipage}
+\fignote{Catatan: Kode HS 720712. YoY = Maret–Juli 2026 dibandingkan Maret–Juli 2025. Angka negara GCC berasal dari data mirror (impor yang dilaporkan negara mitra). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g07}. Turki (+1.050,3\%) tidak ditampilkan karena basis 2025 sangat kecil. Pangsa berdasarkan negara yang datanya tersedia pada bulan yang sama di kedua periode.}
+\end{plainfigure}
+
+Peningkatan ekspor baja setengah jadi dunia terutama didorong oleh
+Tiongkok, dengan kenaikan volume sebesar 236,6\%, sehingga pangsa pasar
+meningkat dari 10,3\% menjadi 26,5\% (Gambar \ref{fig:g20}). Tiongkok
+juga naik menjadi eksportir terbesar kedua setelah Brasil. Kenaikan
+tersebut antara lain didorong oleh berkurangnya pasokan slab dari Iran
+sejak akhir Februari 2026, sehingga permintaan beralih ke Tiongkok.
+Taiwan dan Korea Selatan juga mencatat kenaikan volume ekspor
+masing-masing sebesar 355,3\% dan 196,9\%. Tambahan ekspor dari
+negara-negara tersebut melampaui penurunan pasokan GCC, sehingga
+perdagangan baja setengah jadi dunia tetap meningkat meskipun konflik
+mengganggu produksi di Timur Tengah.
+
+Pergeseran pasokan baja setengah jadi ke Tiongkok berpotensi berlanjut
+mengingat produksi baja Iran masih menghadapi gangguan akibat konflik.
+Pada 2025, Iran merupakan salah satu dari tiga eksportir slab terbesar
+dunia bersama Rusia dan Brasil. Namun, serangan pada 27 Maret 2026
+merusak fasilitas penyimpanan dan pasokan listrik di Khouzestan Steel
+dan Mobarakeh Steel, dua produsen baja utama Iran. Gangguan produksi
+Iran juga berkaitan dengan penurunan ekspor Oman karena sebagian besar
+slab yang tercatat sebagai ekspor Oman berasal dari produksi Iran.
+Selama gangguan produksi tersebut berlanjut, Tiongkok berpotensi
+mempertahankan peran sebagai pemasok utama slab bagi negara importir di
+Asia, termasuk Indonesia.
+
+\subsection{Pergeseran Impor Komoditas Utama dari GCC di
+Indonesia}\label{pergeseran-impor-komoditas-utama-dari-gcc-di-indonesia}
+
+Perubahan pasokan global pasca konflik turut memengaruhi asal impor
+komoditas utama Indonesia, termasuk dari negara-negara GCC. Pada 2025,
+nilai impor Indonesia dari GCC untuk enam komoditas utama, yaitu produk
+minyak ringan, minyak mentah, sulfur, LPG (propana dan butana), baja
+setengah jadi, dan diesel, mencapai USD6,6 miliar. Produk minyak ringan
+dan minyak mentah memiliki nilai impor terbesar, masing-masing sebesar
+USD1,9 miliar (28,4\%) dan USD1,6 miliar (24,8\%). Sulfur dan LPG
+menyusul dengan nilai sekitar USD1,2 miliar, masing-masing mencakup
+18,2\% dan 17,7\%, diikuti baja setengah jadi sebesar USD550 juta
+(8,3\%) dan diesel sebesar USD174 juta (2,6\%). Dari sisi volume,
+ketergantungan impor Indonesia pada GCC paling tinggi untuk sulfur dan
+baja setengah jadi, dengan pangsa masing-masing sebesar 75,9\% dan
+56,8\% dari total impor komoditas terkait. Sementara itu, pangsa GCC
+pada impor LPG, minyak mentah, produk minyak ringan, dan diesel
+masing-masing mencapai 29,1\%, 18,1\%, 15,0\%, dan 2,5\%. Secara
+keseluruhan, GCC memasok 22,6\% dari total volume impor Indonesia untuk
+keenam komoditas tersebut (Tabel \ref{tbl:ringkasan}).
+
+\begin{table}[tb]
+\caption{Ringkasan Impor Enam Komoditas Utama Indonesia dari GCC}\label{tbl:ringkasan}
+\centering\scriptsize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.5cm}rrrrrrrr>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{1.8cm}@{}}
+\toprule
+ & Impor dari & \multicolumn{3}{c}{Pangsa volume GCC} & \multicolumn{2}{c}{Perubahan dari GCC} & \multicolumn{2}{c}{Perubahan total} & \multicolumn{2}{c}{Pemasok utama} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+Komoditas & GCC 2025 & 2025 & Mar–Agu & Mar–Agu & Nilai & Volume & Nilai & Volume & Mar–Agu 2025 & Mar–Agu 2026 \\
+ & (USD juta) & & 2025 & 2026 & & & & & & \\
+\midrule
+Minyak mentah & 1.649,2 & 18,1\% & 19,9\% & 18,7\% & +31,4\% & −0,9\% & +40,6\% & +5,5\% & Angola (25,7\%)\newline Nigeria (23,9\%)\newline Arab Saudi (19,9\%) & Nigeria (23,3\%)\newline Arab Saudi (16,5\%)\newline Angola (13,6\%) \\
+Produk minyak ringan & 1.886,4 & 15,0\% & 14,0\% & 7,8\% & −21,1\% & −41,8\% & +52,3\% & +4,8\% & Singapura (52,6\%)\newline Malaysia (25,4\%)\newline Arab Saudi (8,5\%) & Singapura (55,6\%)\newline Malaysia (26,5\%)\newline Mesir (4,3\%) \\
+Diesel & 174,4 & 2,5\% & 2,7\% & 1,2\% & −8,7\% & −51,8\% & +86,0\% & +9,3\% & Singapura (37,0\%)\newline Rusia (25,7\%)\newline Malaysia (22,6\%) & Malaysia (33,6\%)\newline Singapura (29,2\%)\newline Rusia (16,6\%) \\
+LPG & 1.176,1 & 29,1\% & 31,0\% & 5,5\% & −76,6\% & −81,3\% & +36,1\% & +5,2\% & AS (67,7\%)\newline Qatar (12,6\%)\newline UEA (12,4\%) & AS (89,2\%)\newline Aljazair (2,5\%)\newline Australia (2,4\%) \\
+Sulfur & 1.206,7 & 75,9\% & 78,2\% & 50,6\% & +88,8\% & −38,4\% & +203,3\% & −4,9\% & Arab Saudi (38,4\%)\newline Qatar (19,3\%)\newline Kuwait (10,1\%) & Kanada (25,2\%)\newline Arab Saudi (21,4\%)\newline UEA (18,0\%) \\
+Baja setengah jadi & 550,0 & 56,8\% & 49,6\% & 21,8\% & −4,6\% & −6,8\% & +129,4\% & +111,8\% & Oman (48,5\%)\newline Rusia (38,0\%)\newline Korea Selatan (4,0\%) & Tiongkok (60,8\%)\newline Oman (17,1\%)\newline Rusia (12,6\%) \\
+\midrule
+\textbf{Enam komoditas} & \textbf{6.642,8} & \textbf{22,6\%} & \textbf{22,6\%} & \textbf{13,6\%} & \textbf{+1,9\%} & \textbf{−34,5\%} & \textbf{+60,6\%} & \textbf{+8,5\%} & – & – \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+Catatan: Perubahan = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025. Pangsa dan pemasok utama berdasarkan volume (ton); angka dalam kurung = pangsa volume impor komoditas tersebut. GCC = Arab Saudi, UEA, Qatar, Kuwait, Oman, dan Bahrain.
+\end{minipage}
+\end{table}
+
+Pasca konflik, nilai impor keenam komoditas dari seluruh negara
+meningkat 60,6\%, dari USD16,7 miliar pada Maret-Agustus 2025 menjadi
+USD26,8 miliar pada Maret-Agustus 2026 (Gambar \ref{fig:g21}). Namun,
+volume impor hanya meningkat 8,5\%, sehingga kenaikan nilai impor
+terutama mencerminkan peningkatan harga. Pola serupa terlihat pada impor
+dari GCC, dengan volume turun 34,5\%, sementara nilai impor justru
+meningkat 1,9\% menjadi USD3,3 miliar. Penurunan volume impor dari GCC
+di tengah kenaikan total impor mendorong pangsa GCC turun dari 22,6\%
+menjadi 13,6\% (Gambar \ref{fig:g22}). Dengan demikian, Indonesia
+mengimpor volume komoditas yang sedikit lebih besar dengan biaya yang
+jauh lebih tinggi, sekaligus mengurangi porsi pembelian dari GCC. Namun,
+perubahan asal impor tersebut tidak merata pada keenam komoditas (Gambar
+\ref{fig:g23}), sebagaimana diuraikan pada bagian berikut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g21-impor-id-nilai.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g22-impor-id-pangsa-gcc.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Nilai Impor Enam Komoditas Utama Indonesia, Januari 2025–Agustus 2026 (USD Juta)}\label{fig:g21}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor Indonesia dari GCC per Komoditas (Persen)}\label{fig:g22}
+\end{minipage}
+\fignote{Catatan: Enam komoditas = minyak mentah (HS 270900), produk minyak ringan (271012), diesel (271019), LPG (271112 dan 271113), sulfur (250300), dan baja setengah jadi (720712). Pangsa berdasarkan volume (ton). GCC = Arab Saudi, UEA, Qatar, Kuwait, Oman, dan Bahrain.}
+\end{plainfigure}
+
+\begin{plainfigure}
+\centering
+\includegraphics[width=\linewidth]{fig/g23-peta-pemasok.png}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pergeseran Pemasok Utama Impor Indonesia, Maret–Agustus 2025 dan Maret–Agustus 2026}\label{fig:g23}
+\fignote{Catatan: Pemasok utama = negara dengan volume impor terbesar. LPG = propana dan butana. Jalur bersifat ilustratif.}
+\end{plainfigure}
+
+\subsubsection{Pergeseran Impor Minyak Mentah di
+Indonesia}\label{pergeseran-impor-minyak-mentah-di-indonesia}
+
+Minyak mentah (kode HS 270900) merupakan bahan baku utama kilang
+domestik, dengan nilai impor mencapai USD9,3 miliar pada 2025.
+Berdasarkan volume, Nigeria dan Angola menjadi pemasok utama dengan
+pangsa masing-masing sebesar 26,3\% dan 21,2\%. Sementara itu, GCC
+menyumbang 18,1\% dari total volume impor minyak mentah Indonesia,
+seluruhnya berasal dari Arab Saudi yang menempati posisi pemasok
+terbesar ketiga. Pasokan Arab Saudi relatif sulit digantikan dalam
+jangka pendek karena minyak mentah jenis Arab Light dan Arab Medium
+hampir seluruhnya diolah di Kilang Cilacap berkapasitas 348 ribu barel
+per hari. Konfigurasi kilang tersebut dirancang untuk mengolah minyak
+mentah yang lebih berat, sehingga tidak semua jenis minyak mentah dapat
+langsung menggantikan pasokan Arab Saudi.
+
+Pasca konflik, nilai impor minyak mentah Indonesia dari seluruh negara
+meningkat 40,6\% pada Maret-Agustus 2026 dibandingkan periode yang sama
+tahun sebelumnya, sementara volume hanya meningkat 5,5\% (Gambar
+\ref{fig:g24}). Nilai impor dari GCC juga naik 31,4\%, meskipun volume
+turun tipis sebesar 0,9\%, sehingga kenaikan nilai terutama mencerminkan
+peningkatan harga. Pangsa volume impor dari GCC relatif stabil, hanya
+turun dari 19,9\% menjadi 18,7\% (Gambar \ref{fig:g25}). Volume impor
+dari Arab Saudi turun 12,2\%, tetapi sebagian penurunan tersebut
+diimbangi oleh masuknya UEA sebagai pemasok baru yang menempati
+peringkat kesepuluh. Secara bulanan, volume impor dari GCC turun tajam
+pada April 2026 ketika arus pelayaran melalui Selat Hormuz mencapai
+titik terendah, kemudian mulai pulih pada Mei 2026. Rata-rata volume
+impor minyak mentah bulanan pada Maret-Agustus 2026 bahkan berada 3,6\%
+di atas rata-rata bulanan 2025, sementara impor dari GCC meningkat
+6,6\%. Dengan demikian, gangguan pasokan dari GCC belum menyebabkan
+perubahan besar pada pangsa impor minyak mentah Indonesia dari kawasan
+tersebut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g24-id-minyak-mentah-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g25-id-minyak-mentah-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Perubahan Volume Impor Minyak Mentah Indonesia per Negara Asal, Maret–Agustus 2026 (Persen, YoY)}\label{fig:g24}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor Minyak Mentah Indonesia per Negara Asal (Persen)}\label{fig:g25}
+\end{minipage}
+\fignote{Catatan: YoY = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025, berdasarkan volume (ton). Negara yang ditampilkan: total, GCC, negara yang dibahas dalam naskah, serta negara dengan kontribusi minimal ±2 poin persentase terhadap perubahan total volume impor dan pangsa Mar–Agu 2025 minimal 0,5\%. Batang cokelat = GCC dan anggotanya. Pemasok baru tanpa volume pada periode 2025 tidak ditampilkan: Kazakhstan, UEA, Pantai Gading, dan Rusia. Batang Malaysia dipotong pada +400\%; label menunjukkan nilai sebenarnya. Grafik pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
+\end{plainfigure}
+
+Pergeseran pemasok minyak mentah Indonesia lebih terlihat pada
+negara-negara di luar GCC. Nigeria menjadi pemasok terbesar dengan
+pangsa volume impor 23,3\%, didukung oleh kenaikan volume sebesar 2,9\%.
+Sebaliknya, Angola turun dari pemasok terbesar menjadi peringkat ketiga
+setelah volume impor turun 44,3\%. Penurunan tersebut sebagian diimbangi
+oleh peningkatan impor dari Brasil dan Malaysia, masing-masing sebesar
+108,6\% dan 590,2\%, sehingga Malaysia naik dari peringkat ke-14 menjadi
+pemasok terbesar kelima. Pemerintah juga memperluas sumber pasokan
+melalui kontrak pembelian minyak mentah dari Rusia yang ditandatangani
+pada Mei 2026, dengan target impor mencapai 150 juta barel hingga akhir
+tahun. Namun, hingga Agustus 2026, impor dari Rusia baru tercatat
+sebesar 104 ribu ton pada Juni 2026. Sementara itu, komitmen pembelian
+minyak mentah dari AS senilai USD4,5 miliar dalam kesepakatan dagang
+Indonesia-AS belum tercermin pada data impor. Perubahan struktur sepuluh
+pemasok terbesar juga terlihat dari masuknya Malaysia, Pantai Gading,
+Kazakhstan, dan UEA, menggantikan Australia, AS, Azerbaijan, dan Ghana.
+
+\subsubsection{Pergeseran Impor Produk Minyak Ringan di
+Indonesia}\label{pergeseran-impor-produk-minyak-ringan-di-indonesia}
+
+Produk minyak ringan (kode HS 271012), yang mencakup bensin dan nafta,
+merupakan komoditas dengan nilai impor terbesar di Indonesia, yaitu
+USD13,3 miliar pada 2025. Impor bensin Indonesia mencapai 20 juta
+kiloliter per tahun, karena produksi kilang domestik belum mampu
+memenuhi kebutuhan dalam negeri. Berdasarkan volume, impor produk ini
+sejak awal didominasi oleh Singapura (51,2\%) dan Malaysia (27,8\%).
+Negara GCC berperan sebagai pemasok lapis kedua dengan pangsa volume
+impor 15,0\%, terutama dari Arab Saudi (6,8\%) dan UEA (3,6\%).
+
+Pasca konflik, nilai impor produk minyak ringan dari seluruh negara naik
+52,3\%, sementara volumenya hanya naik 4,8\% (Gambar \ref{fig:g26}).
+Sebaliknya, nilai impor dari GCC turun 21,1\% dan volumenya turun lebih
+dalam, yaitu 41,8\%, sehingga pangsa volume impor dari GCC turun dari
+14,0\% menjadi 7,8\% (Gambar \ref{fig:g27}). Penurunan terbesar terjadi
+pada Arab Saudi dan UEA, dengan volume masing-masing turun 61,3\% dan
+47,5\%, sementara Bahrain berhenti memasok. Dari sisi tren, volume impor
+dari GCC turun tajam pada April-Mei 2026, lalu mulai pulih pada bulan
+Juni. Secara rata-rata, volume impor produk minyak ringan bulanan pada
+Maret-Agustus 2026 berada 1,6\% di atas rata-rata bulanan 2025,
+sementara volume dari GCC masih 47,1\% di bawah rata-rata tersebut.
+Kondisi ini menunjukkan bahwa kebutuhan domestik tetap dapat dipenuhi
+dari pemasok lain, meskipun dengan harga yang lebih tinggi.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g26-id-produk-ringan-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g27-id-produk-ringan-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Perubahan Volume Impor Produk Minyak Ringan Indonesia per Negara Asal, Maret–Agustus 2026 (Persen, YoY)}\label{fig:g26}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor Produk Minyak Ringan Indonesia per Negara Asal (Persen)}\label{fig:g27}
+\end{minipage}
+\fignote{Catatan: YoY = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025, berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g24}. Grafik pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
+\end{plainfigure}
+
+Penurunan pasokan dari GCC terutama diimbangi oleh peningkatan impor
+dari Singapura dan Malaysia, dengan kenaikan volume masing-masing
+sebesar 10,7\% dan 9,3\%. Peningkatan tersebut mendorong pangsa gabungan
+kedua negara mencapai 82,1\% dari total volume impor produk minyak
+ringan Indonesia. Mesir juga naik dari peringkat keenam menjadi pemasok
+terbesar ketiga setelah volume impor meningkat 143,6\%. Dalam struktur
+sepuluh pemasok terbesar, India, Qatar, Siprus, dan Spanyol masuk
+menggantikan Tunisia, Tiongkok, Bahrain, dan Rusia. Untuk menjaga
+ketersediaan bensin domestik, Pertamina meningkatkan volume impor
+menjadi 9 juta barel per bulan pada April-Juni 2026, dari 8 juta barel
+per bulan pada triwulan I 2026. Selain itu, pengoperasian kembali unit
+Residual Fluid Catalytic Cracking (RFCC) di Kilang Balikpapan pada akhir
+Maret 2026 diprakirakan dapat mengurangi kebutuhan impor bensin sebesar
+40-45 ribu barel per hari, meskipun peningkatan produksi berlangsung
+bertahap.
+
+\subsubsection{Pergeseran Impor Diesel di
+Indonesia}\label{pergeseran-impor-diesel-di-indonesia}
+
+Impor diesel (kode HS 271019) Indonesia mencapai USD5,9 miliar pada
+2025. Berdasarkan volume, Singapura, Malaysia, dan Rusia menjadi pemasok
+utama dengan pangsa masing-masing sebesar 42,0\%, 24,1\%, dan 17,3\%.
+Sementara itu, GCC hanya menyumbang 2,5\% dari total volume impor
+diesel, terutama berasal dari Qatar (1,5\%). Dengan pangsa yang relatif
+kecil, ketergantungan langsung impor diesel Indonesia terhadap pasokan
+GCC lebih terbatas dibandingkan komoditas energi lain.
+
+Pasca konflik, diesel mencatat kenaikan nilai impor tertinggi di antara
+komoditas energi, yaitu 86,0\%, sementara volume hanya meningkat 9,3\%
+(Gambar \ref{fig:g28}). Perbedaan tersebut terutama mencerminkan
+kenaikan harga seiring pengetatan pasokan diesel global. Sebaliknya,
+nilai impor dari GCC turun 8,7\% dan volume turun lebih dalam sebesar
+51,8\%, sehingga pangsa volume impor GCC turun dari 2,7\% menjadi 1,2\%
+(Gambar \ref{fig:g29}). Penurunan terbesar terjadi pada Qatar dan UEA,
+dengan volume masing-masing turun 73,9\% dan 98,1\%, sementara Oman
+masuk sebagai pemasok baru. Secara rata-rata, volume impor diesel
+bulanan pada Maret--Agustus 2026 masih 2,7\% lebih tinggi dibandingkan
+rata-rata bulanan 2025, sedangkan impor dari GCC berada 51,4\% di bawah
+rata-rata tersebut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g28-id-diesel-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g29-id-diesel-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Perubahan Volume Impor Diesel Indonesia per Negara Asal, Maret–Agustus 2026 (Persen, YoY)}\label{fig:g28}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor Diesel Indonesia per Negara Asal (Persen)}\label{fig:g29}
+\end{minipage}
+\fignote{Catatan: YoY = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025, berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g24}. Pemasok baru tanpa volume pada periode 2025 tidak ditampilkan: Oman. Grafik pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
+\end{plainfigure}
+
+Pergeseran pemasok diesel Indonesia terutama terlihat dari posisi
+Malaysia yang menggantikan Singapura sebagai pemasok terbesar. Volume
+impor dari Malaysia meningkat 62,4\%, sehingga pangsa pasar naik dari
+22,6\% menjadi 33,6\%. Sebaliknya, volume impor dari Singapura turun
+13,7\%, sementara Korea Selatan mencatat kenaikan sebesar 147,1\% dan
+naik menjadi pemasok terbesar keempat. Secara bulanan, total volume
+impor diesel relatif tinggi pada Maret--Juni 2026, kemudian menurun pada
+Juli--Agustus 2026 hingga berada 29,7\% di bawah rata-rata bulanan 2025
+pada Agustus. Selain gangguan pasokan global, penurunan tersebut juga
+dipengaruhi oleh penerapan mandatori biodiesel 50\% (B50) sejak 1 Juli
+2026, disertai rencana penghentian impor solar bersubsidi. Pemerintah
+memprakirakan penerapan B50 dapat mengurangi konsumsi diesel fosil
+sebesar 4 juta kiloliter per tahun.
+
+\subsubsection{Pergeseran Impor LPG di
+Indonesia}\label{pergeseran-impor-lpg-di-indonesia}
+
+LPG (gabungan propana dan butana, kode HS 271112 dan 271113) merupakan
+komoditas energi dengan ketergantungan impor yang tinggi. Impor LPG
+memenuhi 80,6\% kebutuhan nasional pada 2025 dan meningkat menjadi
+84,0\% pada Januari--Februari 2026, dengan kebutuhan mencapai 26 ribu
+ton per hari. Nilai impor LPG Indonesia tercatat sebesar USD3,8 miliar
+pada 2025. Berdasarkan volume, AS menjadi pemasok utama dengan pangsa
+70,3\%, sementara GCC menyumbang 29,1\%, terutama berasal dari Qatar
+(11,8\%) dan UEA (11,7\%).
+
+LPG mencatat pergeseran asal impor terbesar di antara komoditas energi
+pasca konflik. Pada Maret--Agustus 2026, volume impor LPG dari GCC turun
+81,3\% dibandingkan periode yang sama tahun sebelumnya (Gambar
+\ref{fig:g30}), sementara nilai impor turun 76,6\%. Penurunan tersebut
+mendorong pangsa GCC dalam total volume impor LPG Indonesia turun dari
+31,0\% menjadi 5,5\% (Gambar \ref{fig:g31}). Qatar dan Bahrain tidak
+lagi tercatat sebagai pemasok, sedangkan volume impor dari UEA turun
+79,9\%. Meskipun demikian, volume impor LPG Indonesia dari seluruh
+negara tetap meningkat 5,2\%, dengan kenaikan nilai yang lebih tinggi
+sebesar 36,1\%, terutama mencerminkan peningkatan harga. Secara bulanan,
+rata-rata volume impor LPG pada Maret--Agustus 2026 berada 1,3\% di atas
+rata-rata bulanan 2025, sementara volume dari GCC masih 80,8\% di bawah
+rata-rata tersebut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g30-id-lpg-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g31-id-lpg-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Perubahan Volume Impor LPG Indonesia per Negara Asal, Maret–Agustus 2026 (Persen, YoY)}\label{fig:g30}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor LPG Indonesia per Negara Asal (Persen)}\label{fig:g31}
+\end{minipage}
+\fignote{Catatan: YoY = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025, berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g24}. Pemasok baru tanpa volume pada periode 2025 tidak ditampilkan: Aljazair. Grafik pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
+\end{plainfigure}
+
+Penurunan impor dari GCC terutama diimbangi oleh peningkatan pasokan
+dari AS. Volume impor LPG dari AS meningkat 38,7\% pada Maret--Agustus
+2026 dibandingkan periode yang sama tahun sebelumnya, sehingga pangsa AS
+dalam total volume impor LPG Indonesia naik dari 67,7\% menjadi 89,2\%.
+Aljazair juga masuk sebagai pemasok baru di peringkat kedua, sementara
+Australia naik dari peringkat ketujuh menjadi ketiga. Untuk menjaga
+ketersediaan LPG domestik, pemerintah mengalihkan sebagian nafta di
+Kilang Balikpapan guna meningkatkan produksi LPG, mengalihkan LPG
+industri untuk memenuhi kebutuhan LPG 3 kg, serta meminta kilang LPG
+swasta memprioritaskan penjualan kepada Pertamina Patra Niaga.
+Pemerintah juga membebaskan bea masuk impor LPG sebesar 5\% selama enam
+bulan, terutama untuk mendukung industri petrokimia yang menghadapi
+keterbatasan pasokan nafta. Dengan demikian, Indonesia mampu
+menggantikan sebagian besar penurunan pasokan GCC melalui peningkatan
+impor dari AS, tetapi struktur impor LPG menjadi semakin terkonsentrasi
+pada satu negara pemasok.
+
+\subsubsection{Pergeseran Impor Sulfur di
+Indonesia}\label{pergeseran-impor-sulfur-di-indonesia}
+
+Sulfur (kode HS 250300) menjadi semakin penting bagi Indonesia seiring
+berkembangnya hilirisasi nikel. Sulfur merupakan bahan baku asam sulfat
+yang digunakan \emph{smelter} nikel berteknologi \emph{High Pressure
+Acid Leaching} (HPAL) untuk menghasilkan \emph{Mixed Hydroxide
+Precipitate} (MHP), bahan untuk baterai kendaraan listrik. Setiap ton
+nikel dalam MHP yang dihasilkan melalui HPAL membutuhkan 10-12 ton
+sulfur. Nilai impor sulfur Indonesia tercatat USD1,6 miliar pada 2025.
+Ketergantungan pada GCC sangat tinggi, dengan pangsa volume impor
+75,9\%, terutama dari Arab Saudi (32,9\%), Qatar (17,4\%), dan UEA
+(16,7\%), sedangkan Kanada menjadi pemasok non-GCC terbesar (9,6\%).
+
+Pasca konflik, sulfur mencatat kenaikan nilai impor tertinggi di antara
+keenam komoditas. Nilai impor sulfur naik 203,3\%, sementara volumenya
+justru turun 4,9\% (Gambar \ref{fig:g32}). Nilai impor dari GCC naik
+88,8\%, tetapi volumenya turun 38,4\%, sehingga pangsa volume impor dari
+GCC turun dari 78,2\% menjadi 50,6\% (Gambar \ref{fig:g33}). Volume dari
+Qatar, Kuwait, dan Arab Saudi masing-masing turun 79,2\%, 48,1\%, dan
+47,0\%, sementara volume dari UEA justru naik 79,7\%. Dari sisi tren,
+rata-rata volume impor sulfur bulanan pada Maret-Agustus 2026 masih
+15,6\% di bawah rata-rata bulanan 2025, sementara volume dari GCC berada
+43,7\% di bawah rata-rata tersebut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g32-id-sulfur-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g33-id-sulfur-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Perubahan Volume Impor Sulfur Indonesia per Negara Asal, Maret–Agustus 2026 (Persen, YoY)}\label{fig:g32}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor Sulfur Indonesia per Negara Asal (Persen)}\label{fig:g33}
+\end{minipage}
+\fignote{Catatan: YoY = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025, berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g24}. Pemasok baru tanpa volume pada periode 2025 tidak ditampilkan: Kazakhstan. Tidak ditampilkan karena basis 2025 sangat kecil: India (+141.255,2\%) dan AS (+5.768,4\%). Grafik pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
+\end{plainfigure}
+
+Penurunan pasokan dari GCC terutama diimbangi oleh peningkatan impor
+dari Kanada, dengan volume naik 164,9\% dibandingkan periode yang sama
+tahun sebelumnya. Peningkatan tersebut mendorong Kanada menjadi pemasok
+sulfur terbesar bagi Indonesia, dengan pangsa volume impor mencapai
+25,2\%. India, AS, dan Kazakhstan juga masuk ke dalam sepuluh pemasok
+terbesar. Namun, peningkatan pasokan dari Kanada menghadapi kendala
+logistik karena sebagian besar persediaan sulfur berada di Alberta dalam
+bentuk balok padat yang harus dilelehkan dan diolah kembali menjadi
+butiran sebelum dikirim. Keterbatasan tersebut membuat tambahan pasokan
+Kanada belum mampu sepenuhnya menggantikan penurunan impor GCC, sehingga
+berpotensi meningkatkan biaya produksi industri hilirisasi nikel. Untuk
+memperkuat pasokan domestik, MIND ID sedang menginventarisasi potensi
+sulfur dari produk sampingan tambang tembaga dan emas, sementara PT Vale
+Indonesia dan Huayou mengkaji pemanfaatan teknologi rotary kiln smelting
+blast furnace (RKSBF) untuk mengolah sisa sulfur dari limbah HPAL.
+Namun, kedua upaya tersebut masih dalam tahap kajian, sehingga kebutuhan
+impor sulfur yang mencapai 5,3 juta ton per tahun diprakirakan tetap
+tinggi dalam jangka pendek.
+
+\subsubsection{Pergeseran Impor Baja Setengah Jadi di
+Indonesia}\label{pergeseran-impor-baja-setengah-jadi-di-indonesia}
+
+Baja setengah jadi (kode HS 720712) menjadi bahan baku utama di
+Indonesia untuk menghasilkan pelat dan baja lembaran. Nilai impor produk
+ini tercatat USD962 juta pada 2025, dengan pangsa volume impor dari GCC
+mencapai 56,8\%. Berdasarkan volume, Oman merupakan pemasok terbesar
+(55,7\%), diikuti Rusia (28,7\%) dan Tiongkok (6,2\%). Pada tahun yang
+sama, impor memenuhi 55\% konsumsi baja jadi nasional, meskipun
+utilisasi kapasitas produksi domestik baru mencapai 50--52\%.
+
+Pasca konflik, nilai impor baja setengah jadi naik 129,4\% pada
+Maret-Agustus 2026, dengan volume naik 111,8\% (Gambar \ref{fig:g34}).
+Berbeda dengan komoditas lainnya, kenaikan nilai impor tersebut lebih
+banyak didorong oleh volume dibandingkan harga. Nilai impor dari GCC
+turun 4,6\% dan volumenya turun 6,8\%, tetapi pangsa volume impor dari
+GCC turun lebih tajam dari 49,6\% menjadi 21,8\% (Gambar \ref{fig:g35})
+karena kenaikan impor dari negara lain. Volume dari Oman turun 25,5\%,
+sementara Arab Saudi masuk sebagai pemasok baru di peringkat keempat.
+Dari sisi tren, volume impor dari GCC masih tinggi pada Januari-Maret
+2026, kemudian menurun dan hampir terhenti pada Juli-Agustus 2026.
+Rata-rata volume bulanan dari GCC pada Maret-Agustus 2026 berada 23,9\%
+di bawah rata-rata bulanan 2025, sementara total volume impor justru
+98,0\% di atas rata-rata tersebut.
+
+\begin{plainfigure}
+\centering
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g34-id-baja-chg.png}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.485\linewidth}\centering
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g35-id-baja-pangsa.png}
+\end{minipage}\par
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Perubahan Volume Impor Baja Setengah Jadi Indonesia per Negara Asal, Maret–Agustus 2026 (Persen, YoY)}\label{fig:g34}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\caption{Pangsa Volume Impor Baja Setengah Jadi Indonesia per Negara Asal (Persen)}\label{fig:g35}
+\end{minipage}
+\fignote{Catatan: YoY = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025, berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada Gambar \ref{fig:g24}. Pemasok baru tanpa volume pada periode 2025 tidak ditampilkan: Arab Saudi. Batang Tiongkok dipotong pada +400\%; label menunjukkan nilai sebenarnya. Grafik pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
+\end{plainfigure}
+
+Peningkatan impor baja setengah jadi terutama berasal dari Tiongkok.
+Pada Maret--Agustus 2026, nilai impor dari Tiongkok meningkat dari
+USD12,1 juta menjadi USD639,2 juta dibandingkan periode yang sama tahun
+sebelumnya, dengan volume meningkat 48,7 kali lipat. Peningkatan
+tersebut mendorong pangsa Tiongkok dalam total volume impor baja
+setengah jadi Indonesia naik dari 2,6\% menjadi 60,8\%, sekaligus
+menggantikan Oman sebagai pemasok terbesar. Pergeseran tersebut sejalan
+dengan kelebihan pasokan baja di Tiongkok serta pengalihan arus
+perdagangan akibat kebijakan tarif AS dan Uni Eropa (UE). Dengan
+demikian, struktur impor baja setengah jadi Indonesia berubah dari
+dominasi Oman menjadi dominasi Tiongkok. Peningkatan impor dari Tiongkok
+juga berpotensi menambah tekanan persaingan terhadap industri baja
+domestik yang masih memiliki tingkat utilisasi rendah.
+
+Secara keseluruhan, konflik di Timur Tengah mendorong perubahan struktur
+pemasok impor Indonesia dengan pola yang berbeda antarkomoditas (Gambar
+\ref{fig:g23}). Pangsa GCC dalam impor minyak mentah relatif stabil
+karena kebutuhan kilang domestik terhadap jenis minyak mentah Timur
+Tengah masih sulit digantikan. Sebaliknya, impor produk minyak ringan
+dan diesel semakin mengandalkan Singapura dan Malaysia, sementara AS
+memperkuat dominasi sebagai pemasok LPG. Pada sulfur, Kanada menjadi
+pemasok individu terbesar meskipun GCC masih menyumbang lebih dari
+separuh volume impor. Sementara itu, Tiongkok menggantikan Oman sebagai
+pemasok utama baja setengah jadi. Pergeseran tersebut berhasil
+mengurangi ketergantungan impor pada GCC untuk sebagian besar komoditas,
+tetapi juga meningkatkan konsentrasi pemasok pada sejumlah negara
+alternatif. Risiko yang menyertai perubahan tersebut dibahas lebih
+lanjut pada Bagian 2.4.
+
+\subsection{Pembelajaran bagi Indonesia dan Risiko ke
+Depan}\label{pembelajaran-bagi-indonesia-dan-risiko-ke-depan}
+
+Respons Indonesia pasca konflik terutama mencakup pengalihan sumber
+pasokan dan pengelolaan permintaan. Pemerintah menginstruksikan
+pengadaan energi dari negara di luar Timur Tengah, termasuk peningkatan
+impor minyak mentah dari Nigeria dan kontrak pembelian minyak mentah
+dari Rusia, serta menempuh jalur diplomasi untuk menjamin lintas kapal
+Indonesia di Selat Hormuz. Arah kebijakan tersebut sejalan dengan
+komitmen pembelian energi dari AS senilai USD15 miliar dalam kerangka
+kesepakatan perdagangan resiprokal Indonesia-AS, meskipun hingga Agustus
+2026 komitmen tersebut baru tercermin pada impor LPG. Untuk menjaga
+pasokan LPG, pemerintah meningkatkan impor dari AS, mengalihkan sebagian
+nafta di Kilang Balikpapan untuk menambah produksi LPG, serta
+membebaskan bea masuk impor LPG selama enam bulan. Sementara itu,
+penerapan B50 sejak 1 Juli 2026 diharapkan dapat mengurangi kebutuhan
+impor diesel. Langkah-langkah tersebut berhasil menjaga ketersediaan
+pasokan dalam jangka pendek, tetapi juga meningkatkan ketergantungan
+Indonesia pada sejumlah pemasok alternatif, sebagaimana ditunjukkan pada
+Bagian 2.3.
+
+Pengalaman negara GCC dan negara pemasok pengganti memberikan empat
+pembelajaran bagi Indonesia. Pertama, ketersediaan jalur ekspor
+alternatif menentukan kecepatan pemulihan pasokan. UEA dan Arab Saudi,
+yang memiliki jalur pipa di luar Selat Hormuz, pulih lebih cepat
+dibandingkan Kuwait dan Qatar yang sepenuhnya bergantung pada selat
+tersebut. Kedua, pemulihan produk kilang, LPG, LNG, dan sulfur jauh
+lebih lambat dibandingkan minyak mentah, karena perbaikan kilang dan
+fasilitas gas yang rusak membutuhkan waktu lama, sementara jalur pipa
+alternatif umumnya hanya dapat mengalirkan minyak mentah. Ketiga,
+pasokan pengganti terutama berasal dari AS dan Kanada yang jaraknya
+relatif lebih jauh, dan ketersediaannya juga diperebutkan oleh negara
+importir lain di Asia. Keempat, kemampuan negara pemasok pengganti untuk
+mengisi kekosongan pasokan ditentukan oleh infrastruktur yang telah
+dibangun sebelum konflik, seperti perluasan Pipa Trans Mountain di
+Kanada dan terminal LNG baru di AS. Oleh karena itu, kesiapan menghadapi
+gangguan pasokan perlu dibangun sebelum krisis terjadi, antara lain
+melalui kontrak pasokan alternatif, cadangan energi, dan kemampuan
+kilang untuk mengolah minyak mentah dari berbagai sumber.
+
+Pergeseran tersebut menciptakan sejumlah risiko yang perlu diantisipasi.
+Pertama, pangsa volume impor LPG dari AS yang mencapai 89,2\% membuat
+Indonesia semakin bergantung pada satu sumber pasokan dengan jarak
+pengiriman yang jauh. Waktu pelayaran dari AS ke Indonesia mencapai 39
+hingga 41 hari, tiga kali lipat waktu pelayaran dari Timur Tengah yang
+antara 12 hingga 14 hari. Selain itu, kebijakan perdagangan AS cenderung
+sulit diprediksi, sebagaimana terlihat dari pengenaan tarif resiprokal
+pada 2025. Ketergantungan yang semakin besar pada AS berpotensi membuat
+posisi ekonomi Indonesia lebih rentan, mengingat hubungan dagang dengan
+negara Timur Tengah dan ASEAN selama ini relatif lebih stabil dari sisi
+kebijakan perdagangan. Kedua, impor produk minyak ringan dan diesel yang
+semakin terkonsentrasi pada Singapura dan Malaysia tetap menimbulkan
+paparan tidak langsung terhadap Timur Tengah melalui bahan baku kilang.
+Ketiga, pasokan sulfur yang masih terbatas berpotensi menekan daya saing
+hilirisasi nikel, mengingat sulfur merupakan bahan baku utama
+\emph{smelter} HPAL. Keempat, beralihnya impor baja setengah jadi ke
+Tiongkok berpotensi menambah tekanan terhadap industri baja domestik
+yang utilisasinya masih rendah. Kelima, kenaikan nilai impor berpotensi
+menekan neraca perdagangan migas dan memperbesar kebutuhan anggaran
+subsidi dan kompensasi energi, sehingga ruang fiskal semakin terbatas.
+Keenam, Indonesia bersaing dengan Tiongkok dan India untuk memperoleh
+pasokan pengganti yang sama, terutama LPG dari AS, sehingga ketersediaan
+dan harga pasokan alternatif tidak sepenuhnya berada dalam kendali
+Indonesia.
+
+\section{Penutup}\label{penutup}
+
+\subsection{Kesimpulan}\label{kesimpulan}
+
+Konflik Iran-AS dan penutupan Selat Hormuz sejak awal Maret 2026 telah
+menurunkan ekspor komoditas utama dari GCC secara signifikan, dengan
+dampak yang berbeda antarkomoditas. Pada Maret-Juli 2026, volume ekspor
+minyak mentah GCC turun 28\%, sementara volume ekspor produk minyak
+ringan, diesel, LPG, LNG, dan sulfur turun lebih dalam, antara 58\%
+hingga 80\%. Kekosongan pasokan tersebut terutama diisi oleh AS dan
+Kanada, sedangkan pasokan pengganti untuk produk kilang relatif terbatas
+akibat kurangnya pasokan minyak mentah dari Timur Tengah bagi kilang di
+Asia. Kesiapan negara GCC untuk kembali mengekspor juga tidak merata.
+UEA relatif paling siap karena memiliki jalur pipa ke Fujairah,
+sementara kilangnya telah kembali beroperasi penuh. Arab Saudi berada di
+posisi berikutnya karena dapat mengalihkan sebagian ekspornya melalui
+Pipa East-West ke Yanbu, meskipun fasilitas kilangnya masih rentan
+diserang. Sementara itu, Kuwait dan Qatar paling rentan karena kerusakan
+fasilitas kilang dan ketergantungan penuh pada Selat Hormuz.
+
+Bagi Indonesia, dampak konflik terutama dirasakan melalui jalur harga.
+Pangsa volume impor dari GCC untuk keenam komoditas turun dari 22,6\%
+pada Maret-Agustus 2025 menjadi 13,6\% pada Maret-Agustus 2026. Namun,
+total nilai impor naik 60,6\%, sementara volumenya hanya naik 8,5\%.
+Pola pergeseran juga berbeda antarkomoditas. Impor LPG kini
+terkonsentrasi pada AS dengan pangsa volume impor 89,2\%, impor produk
+minyak ringan dan diesel semakin bergantung pada Singapura dan Malaysia,
+dan impor baja setengah jadi beralih ke Tiongkok. Sementara itu, volume
+impor minyak mentah dari Timur Tengah relatif terjaga karena pasokan
+dari GCC pulih sejak Mei 2026, sedangkan impor sulfur bergeser ke Kanada
+dengan total volume yang masih di bawah rata-rata 2025.
+
+Langkah pemerintah untuk mengalihkan pengadaan ke negara di luar Timur
+Tengah berhasil menjaga ketersediaan pasokan, tetapi Indonesia kini
+menghadapi sejumlah risiko baru, yaitu (i) ketergantungan LPG pada AS
+yang kebijakan perdagangannya cenderung sulit diprediksi dan jarak
+pengirimannya lebih jauh; (ii) paparan tidak langsung terhadap Timur
+Tengah melalui kilang di Singapura dan Malaysia; (iii) risiko terhadap
+hilirisasi nikel akibat mahalnya sulfur; (iv) ancaman terhadap industri
+baja domestik akibat lonjakan impor dari Tiongkok; (v) tekanan terhadap
+ruang fiskal; serta (vi) persaingan dengan negara importir lain untuk
+pasokan pengganti yang sama. Oleh karena itu, kebijakan ketahanan
+pasokan perlu diarahkan tidak hanya untuk mengamankan pasokan dalam
+jangka pendek, tetapi juga untuk mengurangi kerentanan struktural dalam
+jangka panjang.
+
+\subsection{Implikasi Kebijakan}\label{implikasi-kebijakan}
+
+Perkembangan pasca konflik menunjukkan bahwa meskipun ketersediaan
+pasokan nasional relatif terjaga, ketergantungan Indonesia kini bergeser
+ke sejumlah negara pemasok lain yang lebih jauh dan dengan risiko yang
+berbeda. Oleh karena itu, ketahanan pasokan nasional perlu diperkuat
+melalui bauran kebijakan pada tiga aspek, yaitu (i) sumber pasokan, (ii)
+stok dan distribusi, serta (iii) kebutuhan impor dan beban fiskal. Pada
+aspek sumber pasokan, kontrak jangka panjang LPG dengan AS yang telah
+diperoleh perlu diimbangi dengan portofolio pemasok yang lebih seimbang
+dari Australia, Afrika, dan ASEAN, agar komitmen pembelian energi dari
+AS tidak berkembang menjadi vulnerabilitas yang baru. Untuk bahan baku
+industri, pasokan sulfur bagi \emph{smelter} HPAL perlu didiversifikasi
+melalui kontrak jangka panjang dengan pemasok di luar Timur Tengah serta
+didukung percepatan produksi sulfur domestik. Sementara itu, lonjakan
+impor baja setengah jadi dari Tiongkok perlu dipantau secara berkala
+untuk menilai dampaknya terhadap industri baja domestik.
+
+Pada aspek stok dan distribusi, peralihan ke pemasok yang lebih jauh
+dapat memperpanjang waktu pengiriman, sehingga ketersediaan stok perlu
+diperkuat di tingkat nasional maupun daerah. Sebagai negara kepulauan,
+keterlambatan pengiriman dapat menimbulkan kelangkaan di daerah meskipun
+stok nasional tercatat aman. Karena itu, kewajiban stok minimum bagi
+Pertamina dan badan usaha perlu ditetapkan per provinsi, bukan hanya
+secara nasional, dan dipantau secara \emph{real-time}. Langkah ini perlu
+dilengkapi dengan rencana darurat distribusi yang memprioritaskan rumah
+tangga, transportasi publik, dan logistik. Selain stok operasional badan
+usaha, pemerintah perlu mempercepat pembentukan cadangan strategis
+nasional melalui Cadangan Penyangga Energi sebagaimana diatur dalam
+Perpres No.~96/2024. Cadangan tersebut perlu dikuasai negara dan
+dikelola secara terpisah dari stok operasional Pertamina agar dapat
+digunakan ketika terjadi gangguan pasokan berskala besar. Cakupan
+cadangan juga perlu diperluas dengan memasukkan solar, disertai
+penetapan target volume, mekanisme pelepasan stok saat krisis, serta
+penambahan kapasitas penyimpanan di luar Jawa dengan melibatkan
+investasi swasta.
+
+Pada aspek kebutuhan impor dan beban fiskal, kebijakan perlu diarahkan
+untuk mengurangi ketergantungan secara struktural. Pertama,
+ketergantungan pada impor LPG perlu dikurangi melalui perluasan jaringan
+gas bumi untuk rumah tangga dan peningkatan produksi LPG domestik,
+sementara elektrifikasi transportasi perlu didorong untuk menekan
+permintaan BBM. Kedua, kemampuan kilang domestik perlu dievaluasi dan
+ditingkatkan agar mampu memproduksi jenis BBM yang umum diperdagangkan
+di pasar regional. Ketiga, kenaikan nilai impor energi berpotensi terus
+menambah beban subsidi dan kompensasi energi. Subsidi yang melekat pada
+harga BBM cenderung kurang tepat sasaran karena turut dinikmati kelompok
+mampu, sehingga beban anggaran semakin besar ketika harga minyak naik.
+Karena itu, subsidi perlu dialihkan secara bertahap menjadi bantuan
+langsung tunai (BLT) bagi rumah tangga rentan agar lebih tepat sasaran
+dan efisien secara fiskal. Untuk mendukung kebijakan tersebut, data
+penerima dan sistem penyaluran bantuan perlu disiapkan secara akurat
+sebelum terjadi gejolak harga energi.
+
+\section*{Pernyataan
+Reproduksibilitas}\label{pernyataan-reproduksibilitas}
+\addcontentsline{toc}{section}{Pernyataan Reproduksibilitas}
+
+Gambar dan tabel dalam naskah ini disusun dari data Trade Map, JODI,
+IEA, UN Comtrade, OPEC, dan Bloomberg. Berkas gambar tersedia pada
+repositori \url{https://github.com/den-econ/shifting-me}.
+
+\section*{Referensi}\label{referensi}
+\addcontentsline{toc}{section}{Referensi}
+
+\begin{daftarreferensi}
+
+AFP. 2026. ``Figures behind Rush for Hormuz Oil Export Alternatives.''
+\emph{Gulf News}, 1 Agustus 2026.
+\url{https://gulfnews.com/business/energy/figures-behind-rush-for-hormuz-oil-export-alternatives-1.500627246}.
+
+Al Arabiya. 2026. ``Saudi Pipeline That Bypasses Strait of Hormuz Hits
+7-Million-Barrel Goal.'' \emph{Al Arabiya English} (Bloomberg), 28 Maret
+2026.
+\url{https://english.alarabiya.net/business/energy/2026/03/28/saudi-pipeline-that-bypasses-strait-of-hormuz-hits-7millionbarrel-goal}.
+
+Al Jazeera. 2026a. ``Six Killed in Houthi Attack on Bab al-Mandeb Ship,
+Yemen's Government Says.'' \emph{Al Jazeera}, 12 Agustus 2026.
+\url{https://www.aljazeera.com/news/2026/8/12/six-killed-in-houthi-attack-on-bab-al-mandeb-ship-yemens-government-says}.
+
+Al Jazeera. 2026b. ``Saudi Arabia Says East-West Pipeline Hit by Drones
+Launched from Iraq.'' \emph{Al Jazeera}, 11 September 2026.
+\url{https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq}.
+
+Al Jazeera. 2026c. ``UAE Leaves OPEC in Blow to Oil Cartel during War on
+Iran.'' \emph{Al Jazeera}, 28 April 2026.
+\url{https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec}.
+
+Al Jazeera. 2026d. ``US Extends Sanctions Waiver on Russian Oil: Why It
+Matters.'' \emph{Al Jazeera}, 19 Mei 2026.
+\url{https://www.aljazeera.com/news/2026/5/19/us-extends-sanctions-waiver-on-russian-oil-why-it-matters}.
+
+ANTARA. 2026a. ``Indonesia Starts Talks to Secure Tanker Passage through
+Hormuz.'' \emph{ANTARA News}, 28 Maret 2026.
+\url{https://en.antaranews.com/news/410174/indonesia-starts-talks-to-secure-tanker-passage-through-hormuz}.
+
+ANTARA. 2026b. ``Kementerian ESDM Sebut Pasokan Minyak Mentah dari
+Nigeria Sudah Tiba.'' \emph{ANTARA Jatim}, 13 Mei 2026.
+\url{https://jatim.antaranews.com/berita/1065463/kementerian-esdm-sebut-pasokan-minyak-mentah-dari-nigeria-sudah-tiba}.
+
+ANTARA. 2026c. ``Indonesia Scraps LPG Import Duties amid Strait of
+Hormuz Crisis.'' \emph{ANTARA News}, 28 April 2026.
+\url{https://en.antaranews.com/news/413955/indonesia-scraps-lpg-import-duties-amid-strait-of-hormuz-crisis}.
+
+Argus Media. 2026. ``Argentina's LPG Exports to India More than
+Double.'' \emph{Argus Media}, 20 Maret 2026.
+\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2804197-argentina-s-lpg-exports-to-india-more-than-double}.
+
+Azhar, Binish. 2026. ``Hormuz Disruption Drives Americas Crude Exports
+to All-Time High in May.'' \emph{S\&P Global Energy}, 8 Juni 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/060826-hormuz-disruption-drives-americas-crude-exports-to-all-time-high-in-may}.
+
+Bikales, James. 2026. ``US Fuel Exports Hit Record High amid Iran War,
+EIA Says.'' \emph{E\&E News}, 7 Mei 2026.
+\url{https://www.eenews.net/articles/us-fuel-exports-hit-record-high-amid-iran-war-eia-says/}.
+
+Bisnis.com. 2026. ``Indonesia Bakal Impor 150 Juta Barel Minyak Mentah
+dari Rusia.'' \emph{Bisnis.com}, 24 April 2026.
+\url{https://ekonomi.bisnis.com/read/20260424/44/1969079/indonesia-bakal-impor-150-juta-barel-minyak-mentah-dari-rusia}.
+
+Bloomberg. 2026. ``Hormuz Reopening Gains Momentum as Tankers Resume
+Transit.'' \emph{World Oil}, 18 Juni 2026.
+\url{https://www.worldoil.com/news/2026/6/18/hormuz-reopening-gains-momentum-as-tankers-resume-transit}.
+
+Business Recorder. 2026. ``Indonesia to Import More US Crude Oil amid
+Mideast War.'' \emph{Business Recorder} (Reuters), 3 Maret 2026.
+\url{https://www.brecorder.com/news/40409889/indonesia-to-import-more-us-crude-oil-amid-mideast-war}.
+
+Business Today. 2026. ``Brent Oil Prices above \$100 Again after
+Khamenei Signals Hormuz Will Stay Shut.'' \emph{Business} \emph{Today},
+12 Maret 2026.
+\url{https://www.businesstoday.in/markets/story/brent-oil-prices-above-100-after-khamenei-signals-hormuz-will-stay-shut-520374-2026-03-12}.
+
+Chalhoub, Jose. 2026. ``Hormuz Crisis Is Rewriting the Global LPG
+Trade.'' \emph{OilPrice.com}, 5 Agustus 2026.
+\url{https://oilprice.com/Energy/Natural-Gas/Hormuz-Crisis-Is-Rewriting-the-Global-LPG-Trade.html}.
+
+Elimam, Ahmed, Courtney McBride, dan Eric Martin. 2026. ``US Pulls
+Diplomats from Saudi as Houthi and Iran Tensions Worsen.''
+\emph{Bloomberg}, 22 Oktober 2026.
+
+Enerdata. 2026. ``Saudi Arabia Restores East-West Pipeline Flows to 5.8
+mb/d.'' \emph{Daily Energy \& Climate News}, 8 Oktober 2026.
+\url{https://www.enerdata.net/publications/daily-energy-news/saudi-arabia-restores-east-west-pipeline-flows-58-mbd.html}.
+
+Enterprise. 2026. ``GCC Crude Exports Were 12.2 mn bbl/d in 2025, More
+than Twice What Its Hormuz Bypass Pipelines Can Carry.''
+\emph{Enterprise AM}, 11 November 2026.
+\url{https://enterpriseam.com/infrastructure/2026/11/11/gcc-crude-exports-were-12-2-mn-bbl-d-in-2025-more-than-twice-what-its-hormuz-bypass-pipelines-can-carry/}.
+
+ETV Bharat. 2025. ``India Signs `Historic' LPG Deal with the US: Hardeep
+Puri.'' \emph{ETV Bharat}, 17 November 2025.
+\url{https://www.etvbharat.com/en/business/india-signs-historic-lpg-deal-with-the-us-enn25111700929}.
+
+Foreman, Colin. 2026. ``Refinery and LNG Damage to Slow Gulf Recovery.''
+\emph{MEED}, 29 Oktober 2026.
+\url{https://www.meed.com/refinery-and-lng-damage-to-slow-gulf-recovery}.
+
+GMK Center. 2026. ``Iran Has Banned the Export of Slabs and Flat-Rolled
+Products until the End of May.'' \emph{GMK Center}, 28 April 2026.
+\url{https://gmk.center/en/news/iran-has-banned-the-export-of-slabs-and-flat-rolled-products-until-the-end-of-may/}.
+
+Halili, Gent. 2025. \emph{searoute: Python Package for Generating the
+Shortest Sea Route between Two Points}, versi 1.6.0
+\url{https://github.com/genthalili/searoute-py}.
+
+Hilotin, Jay. 2026. ``Hormuz Shipping `Below Normal, but Not Stalled':
+UKMTO.'' \emph{Gulf News}, 10 November 2026.
+\url{https://gulfnews.com/world/mena/hormuz-shipping-below-normal-but-not-stalled-ukmto-1.500741839}.
+
+Hossam, Wael. 2026. ``ADNOC Restores 922,000 bbl/d Ruwais Refinery to
+Full Capacity.'' \emph{Egypt Oil \& Gas}, 3 September 2026.
+\url{https://egyptoil-gas.com/news/adnoc-restores-922000-bbl-d-ruwais-refinery-to-full-capacity/}.
+
+Hydrocarbon Processing. 2026. ``Kuwait's Al-Zour Refinery Expected to
+Restart Two Crude Units by August 10.'' \emph{Hydrocarbon Processing},
+28 Juli 2026.
+\url{https://www.hydrocarbonprocessing.com/news/2026/07/kuwaits-al-zour-refinery-expected-to-restart-two-crude-units-by-august-10/}.
+
+Indonesia Business Post. 2026. ``Vale, Huayou Consider Smelting Facility
+to Tackle Rising Global Sulphur Prices.'' \emph{Indonesia Business
+Post}, 11 September 2026.
+\url{https://indonesiabusinesspost.com/7329/corporate-affairs/vale-huayou-consider-smelting-facility-to-tackle-rising-global-sulphur-prices}.
+
+International Energy Agency. 2026. \emph{Oil Market Report}, edisi
+Maret-November 2026. Paris: International Energy Agency.
+\url{https://www.iea.org/reports/oil-market-report-november-2026}.
+
+International Trade Centre. 2026. \emph{Trade Map: Trade Statistics for
+International Business Development}. Data impor bulanan Indonesia kode
+HS 250300, 270900, 271012, 271019, 271112, 271113, dan 720712, serta
+data ekspor bulanan seluruh negara kode HS 250300, 271112, 271113, dan
+720712. \url{https://www.trademap.org}.
+
+Joint Organisations Data Initiative. 2026. \emph{JODI Oil World
+Database}. Data ekspor dan produksi minyak mentah serta produk minyak
+bulanan, 2025-2026. Riyadh: International Energy Forum.
+\url{https://www.jodidata.org}.
+
+Karyza, Divya. 2026. ``Indonesia's HPAL Plants Scramble as Iran War
+Threatens Sulfur Supply.'' \emph{The Jakarta Post}, 11 Maret 2026.
+\url{https://www.thejakartapost.com/business/2026/03/13/indonesias-hpal-plants-scramble-as-iran-war-threatens-sulfur-supply}.
+
+Katadata. 2026. ``MIND ID Kembangkan Sulfur Domestik untuk Industri
+Nikel.'' \emph{Katadata}, 23 Juni 2026.
+\url{https://katadata.co.id/info/6a3a6747aa05b/mind-id-kembangkan-sulfur-domestik-untuk-industri-nikel}.
+
+Kennedy, Charles. 2026. ``Saudi Crude Output Jumps 26\% as Riyadh
+Reports Near Pre-War Production.'' \emph{OilPrice.com}, 11 November
+2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Saudi-Crude-Output-Jumps-26-as-Riyadh-Reports-Near-Pre-War-Production.html}.
+
+Khan, Shariq, dan Scott DiSavino. 2026. ``US Crude Oil Output Fell in
+May while Exports Hit Record, EIA Says.'' \emph{BOE Report (Reuters)},
+31 Juli 2026.
+\url{https://boereport.com/2026/07/31/us-crude-oil-output-fell-in-may-while-exports-hit-record-eia-says/}.
+
+Kondalamahanty, Aditya. 2026. ``Indonesia to Stop Diesel Imports as It
+Shifts to 50\% Biodiesel Blend: Minister.'' \emph{S\&P Global Energy},
+21 April 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/042126-indonesia-to-stop-diesel-imports-as-it-shifts-to-50-biodiesel-blend-minister}.
+
+Krugel, Lauren. 2026. ``AltaGas in Talks with More Asian Customers to
+Supply Fuels from B.C. Terminal: CEO.'' \emph{EnergyNow} (The Canadian
+Press), 12 Juni 2026.
+\url{https://energynow.ca/2026/06/altagas-in-talks-with-more-asian-customers-to-supply-fuels-from-b-c-terminal-ceo/}.
+
+Kurniawan, Hendry. 2026. ``Ketergantungan Impor LPG Naik Jadi 83,97\%
+pada 2026, ESDM Siapkan Mitigasi Pasokan.'' \emph{Investortrust}, 8
+April 2026.
+\url{https://investortrust.id/business/99402/ketergantungan-impor-lpg-naik-jadi-83-97-pada-2026-esdm-siapkan-mitigasi-pasokan}.
+
+Maccioni, Federico. 2026. ``ADNOC Gas Explores New Routes to Bypass
+War-Torn Hormuz.'' \emph{Baird Maritime (Reuters)}, 10 November 2026.
+\url{https://www.bairdmaritime.com/shipping/tankers/gas/adnoc-gas-explores-new-routes-to-bypass-war-torn-hormuz}.
+
+Mardiansyah, Diki. 2026. ``Harga Minyak US\$100 per Barel Bisa Dorong
+Beban Subsidi Energi hingga Rp201 Triliun.'' \emph{Kontan}, 5 Maret
+2026.
+\url{https://industri.kontan.co.id/news/harga-minyak-us-100-per-barel-bisa-dorong-beban-subsidi-energi-hingga-rp-201-triliun}.
+
+Matsuyama, Kanoko, dan Lorelei Smillie. 2026a. ``Oil Declines as Iran
+Diplomacy Picks Up Before Israeli, US Votes.'' \emph{Bloomberg}, 27
+Oktober 2026.
+
+Matsuyama, Kanoko, dan Lorelei Smillie. 2026b. ``Oil Steadies as Renewed
+Mideast Fighting Tests Supply Recovery.'' \emph{Bloomberg}, 18 November
+2026.
+
+Mosquera, Maria. 2026. ``Red Sea Ports Now Central to Middle East
+Sulphur Supply.'' \emph{Argus Media}, 17 April 2026.
+\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2815526-red-sea-ports-now-central-to-middle-east-sulphur-supply}.
+
+Munroe, Tony, dan Siyi Liu. 2026. ``Explainer-What Does a US Naval
+Blockade of Iran Mean for Oil Flows?'' \emph{Al-Monitor (Reuters)}, 14
+April 2026.
+\url{https://www.al-monitor.com/originals/2026/04/explainer-what-does-us-naval-blockade-iran-mean-oil-flows}.
+
+Nagraj, Aarti. 2026. ``Shipping Insurance Surges Again as Attacks
+Intensify over Strait of Hormuz.'' \emph{The National}, 17 Juli 2026.
+\url{https://www.thenationalnews.com/business/2026/07/17/war-risk-shipping-premium-surges-again-as-tensions-escalate-at-strait-of-hormuz/}.
+
+Nair, Prethika, dan Asill Bardh. 2026. ``Indonesia to Import More US
+Crude on Supply Disruptions.'' \emph{Argus Media}, 4 Maret 2026.
+\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2796033-indonesia-to-import-more-us-crude-on-supply-disruptions}.
+
+Organization of the Petroleum Exporting Countries. 2026. \emph{Monthly
+Oil Market Report}, November 2026. Wina: OPEC.
+
+Pandey, Manuja. 2026. ``Corrective Phase Takes Hold in Sulphur, Middle
+East Risks Cloud Outlook.'' \emph{ICIS}, 13 Oktober 2026.
+\url{https://www.icis.com/explore/resources/news/2026/10/13/11237064/corrective-phase-takes-hold-in-sulphur-middle-east-risks-cloud-outlook/}.
+
+Paraskova, Tsvetana. 2026a. ``Iran Strikes Saudi Red Sea Refinery as Oil
+Threats Escalate.'' \emph{OilPrice.com}, 19 Maret 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Iran-Strikes-Saudi-Red-Sea-Refinery-as-Oil-Threats-Escalate.html}.
+
+Paraskova, Tsvetana. 2026b. ``Gulf Producers Find Workarounds as Hormuz
+Tensions Persist.'' \emph{OilPrice.com}, 8 September 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Gulf-Producers-Find-Workarounds-As-Hormuz-Tensions-Persist.html}.
+
+Pei, Mia, Charlie Mitchell, dan Anita Nugraha. 2026. ``Indonesia Vows to
+Buy \$15 Billion of US Energy, Slashing Inflows from SE Asia.''
+\emph{S\&P Global Commodity Insights}, 20 Februari 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/chemicals/022026-indonesia-to-buy-15-bil-of-us-energy-under-reciprocal-trade-agreement}.
+
+Republik Indonesia. 2024. \emph{Peraturan Presiden Nomor 96 Tahun 2024
+tentang Cadangan Penyangga Energi}. Jakarta: Sekretariat Negara.
+\url{https://peraturan.go.id/files/perpres-no-96-tahun-2024.pdf}.
+
+Reuters. 2026a. ``U.S. Strategic Petroleum Reserve Falls to Lowest Level
+since 1983.'' \emph{Pipeline \& Gas Journal}, 13 Juli 2026.
+\url{https://www.pgjonline.com/news/2026/july/us-strategic-petroleum-reserve-falls-to-lowest-level-since-1983}.
+
+Reuters. 2026b. ``Indonesia Nickel Makers Trim Battery-Feed Output as
+Sulphur Squeeze Bites.'' \emph{Kitco News}, 14 April 2026.
+\url{https://www.kitco.com/news/off-the-wire/2026-04-14/indonesia-nickel-makers-trim-battery-feed-output-sulphur-squeeze-bites}.
+
+Reuters. 2026c. ``Hormuz LNG Traffic in October at Highest since Iran
+War Began.'' \emph{TimesLIVE}, 10 November 2026.
+\url{https://www.timeslive.co.za/news/world/2026-11-10-hormuz-lng-traffic-in-october-at-highest-since-iran-war-began/}.
+
+Reuters. 2026d. ``Qatar LNG Exports Remain Severely Disrupted despite
+Recovery in Gulf Oil Shipments.'' \emph{Cyprus Mail}, 12 Oktober 2026.
+\url{https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments}.
+
+Reuters. 2026e. ``Trans Mountain Pipeline in Canada Hits Full Capacity
+Two Years after Upgrade.'' \emph{BOE Report} (Reuters), 10 Juni 2026.
+\url{https://boereport.com/2026/06/10/trans-mountain-pipeline-in-canada-hits-full-capacity-two-years-after-upgrade/}.
+
+Reuters. 2026f. ``LNG Canada Ramps Up Output as Iran War Threatens
+Global Gas Supplies.'' \emph{Baird Maritime} (Reuters), 10 Maret 2026.
+\url{https://www.bairdmaritime.com/shipping/tankers/gas/lng-canada-ramps-up-output-as-iran-war-threatens-global-gas-supplies}.
+
+S\&P Global Energy. 2026. ``China Slashes Oil Product Exports to Ensure
+Domestic Supply: Sources.'' \emph{S\&P Global Energy}, 5 Maret 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030526-china-slashes-oil-product-exports-to-ensure-domestic-supply-sources}.
+
+Savage, Clark. 2026. ``Houthis Claim Third Attack on Saudi Aramco
+Refinery in Two Weeks.'' \emph{Energy News Beat}, 18 Agustus 2026.
+\url{https://energynewsbeat.co/crude-oil/houthis-claim-third-attack-on-saudi-aramco-refinery-in-two-weeks/}.
+
+Schutters, Lindsey. 2025. ``Explainer: How the Middle East War and
+Trump's Israel-Iran `Ceasefire' Caused Crude Oil Chaos.'' \emph{Daily
+Maverick}, 24 Juni 2025.
+\url{https://www.dailymaverick.co.za/article/2025-06-24-how-the-middle-east-war-and-trumps-israel-iran-ceasefire-caused-crude-oil-chaos}.
+
+Setiadi, Cepi. 2026. ``Indonesia Signs Russian Crude Import Deal, First
+Cargo Expected within Weeks.'' \emph{Petromindo}, 11 Mei 2026.
+\url{https://www.petromindo.com/news/article/indonesia-signs-russian-crude-import-deal-first-cargo-expected-within-weeks}.
+
+Setiawan, Verda Nano. 2026. ``RI Masih Impor 20 Juta KL BBM
+Bensin/Tahun, Tapi Bukan dari Arab Cs.'' \emph{CNBC Indonesia}, 4 Mei
+2026.
+\url{https://www.cnbcindonesia.com/news/20260504133312-4-732029/ri-masih-impor-20-juta-kl-bbm-bensin-tahun-tapi-bukan-dari-arab-cs}.
+
+Shanghai Metals Market. 2026a. ``{[}SMM Insight{]} Strait of Hormuz
+Closure: Sulfur Supply Disruption \& Indonesia MHP Cost Impact.''
+\emph{SMM News}, 2 Maret 2026.
+\url{https://news.metal.com/newscontent/103784759-SMM-Insight-Strait-of-Hormuz-Closure-Sulfur-Supply-Disruption-Indonesia-MHP-Cost-Impact}.
+
+Shanghai Metals Market. 2026b. ``Indonesia Steel Market Outlook 2026:
+Capacity Expansion Meets a Chinese Import Tsunami.'' \emph{SMM News}, 31
+Agustus 2026.
+\url{https://news.metal.com/newscontent/104087211-smm-analysis-indonesia-steel-market-outlook-2026-capacity-expansion-meets-a-chinese-import-tsunami}.
+
+Siekierska, Alicja, dan Wilson Fink. 2026. ``Trade Zone: Grappling with
+Yet Another Critical Commodity Shortage.'' \emph{RBC Thought
+Leadership}, 18 September 2026.
+\url{https://www.rbc.com/en/thought-leadership/geopolitics-trade-and-the-economy/trade-zone-grappling-with-yet-another-critical-commodity-shortage/}.
+
+Slav, Irina. 2026a. ``Qatar Races to Restore LNG Exports despite Ras
+Laffan Setback.'' \emph{OilPrice.com}, 22 Juni 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Qatar-Races-to-Restore-LNG-Exports-Despite-Ras-Laffan-Setback.html}.
+
+Slav, Irina. 2026b. ``Goldman Sachs Warns of Massive Oil Glut in 2027.''
+\emph{OilPrice.com}, 16 November 2026.
+
+Soon, Weilun. 2026. ``Hormuz Traffic Climbs as Supertankers Sail into
+Persian Gulf.'' \emph{gCaptain (Bloomberg)}, 30 Juni 2026.
+\url{https://gcaptain.com/hormuz-traffic-climbs-as-supertankers-sail-into-persian-gulf/}.
+
+Syaharani, Mela. 2026. ``Raih Kontrak Jangka Panjang dari AS, Bahlil
+Sebut Pasokan LPG RI Aman.'' \emph{Katadata}, 14 September 2026.
+\url{https://katadata.co.id/berita/energi/6aa7decbb97ee/raih-kontrak-jangka-panjang-dari-as-bahlil-sebut-pasokan-lpg-ri-aman}.
+
+The Maritime Executive. 2026. ``Strike Damage Confirmed at Giant Saudi
+Refinery Complex.'' \emph{The Maritime Executive}, 28 Oktober 2026.
+\url{https://maritime-executive.com/article/strike-damage-confirmed-at-giant-saudi-refinery-complex}.
+
+The Moscow Times. 2026. ``Russia Bans Producers from Exporting Gasoline
+Until July 31.'' \emph{The Moscow Times}, 2 April 2026.
+\url{https://www.themoscowtimes.com/2026/04/02/russia-bans-producers-from-exporting-gasoline-until-july-31-a92412}.
+
+The National. 2026. ``Kuwait Races to Contain Damage after Drone Strikes
+Oil Refinery.'' \emph{The National}, 7 April 2026.
+\url{https://www.thenationalnews.com/news/gulf/2026/04/07/kuwait-races-to-contain-damage-after-drone-strikes-oil-refinery/}.
+
+The Oregon Group. 2026. ``Global Sulphur Exports Fall 33\% in Six Months
+as Iran War Strands Gulf Cargoes.'' \emph{The Oregon Group}, 22 Oktober
+2026.
+\url{https://theoregongroup.com/latest-news/oil-is-getting-out-of-hormuz-but-gulf-sulphur-is-not/}.
+
+The White House. 2025a. \emph{Regulating Imports with a Reciprocal
+Tariff to Rectify Trade Practices that Contribute to Large and
+Persistent Annual United States Goods Trade Deficits}. Washington, DC:
+The White House.
+\url{https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/}.
+
+The White House. 2025b. \emph{Joint Statement on Framework for United
+States-Indonesia Agreement on Reciprocal Trade}. Washington, DC: The
+White House.
+\url{https://www.whitehouse.gov/briefings-statements/2025/07/joint-statement-on-framework-for-united-states-indonesia-agreement-on-reciprocal-trade/}.
+
+U.S. Energy Information Administration. 2025. ``Amid Regional Conflict,
+the Strait of Hormuz Remains Critical Oil Chokepoint.'' \emph{Today in
+Energy}, 16 Juni 2025.
+\url{https://www.eia.gov/todayinenergy/detail.php?id=65504}.
+
+U.S. Energy Information Administration. 2026. ``U.S. LNG Exports Rose
+23\% in the First Half of 2026 Because of Higher Capacity.'' \emph{Today
+in Energy}, 1 September 2026.
+\url{https://www.eia.gov/todayinenergy/detail.php?id=68064}.
+
+United Nations. 2026. \emph{UN Comtrade Database}. Data ekspor negara
+GCC menurut komoditas dan negara tujuan, 2024. New York: United Nations
+Statistics Division. \url{https://comtradeplus.un.org}.
+
+Wallace, Paul, Arsalan Shahla, dan Omar Tamo. 2026. ``US-Iran Truce
+Collapses as Attacks Worsen, Blockade Restarts.'' \emph{Bloomberg}, 14
+Juli 2026.
+\url{https://news.bloomberglaw.com/international-trade/us-iran-truce-collapses-as-attacks-worsen-and-blockade-returns}.
+
+Watkins, Matthew, Sunil Seepana, dan Thais Terzian. 2026. ``CRU: Middle
+East Conflict Puts Merchant Slab Supply at Risk.'' \emph{Steel Market
+Update}, 24 April 2026.
+\url{https://www.steelmarketupdate.com/2026/04/24/cru-middle-east-conflict-puts-merchant-slab-supply-at-risk/}.
+
+Yieh. 2026. ``Huayou Cobalt Halves Indonesian Nickel Plant Capacity on
+Soaring Sulfur Prices.'' \emph{Yieh}, 30 April 2026.
+\url{https://www.yieh.com/en/News/huayou-cobalt-halves-indonesian-nickel-plant-capacity-on-soaring-sulfur-prices/160363}.
+
+Zhang, Jing. 2026. ``China's Semi-Finished Steel Exports Surge as Trade
+Barriers Hit Finished Products.'' \emph{S\&P Global Energy}, 8 Mei 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/metals/050826-chinas-semi-finished-steel-exports-surge-as-trade-barriers-hit-finished-products}.
+
+\end{daftarreferensi}
 
 \end{document}
