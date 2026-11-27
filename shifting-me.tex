@@ -11,7 +11,7 @@
 % Conference (for proceedings/poster)
 
 % Dates
-\published{18 November 2026}
+\published{26 November 2026}
 
 % Editor and reviewers
 
@@ -22,7 +22,7 @@
 (GCC) Pasca Konflik Iran-AS dan Dampaknya bagi Indonesia}
 
 % Authors and affiliations
-\author{Axel Azriel Alfarizqy \orcid{0000-0001-8695-0514}}
+\author{Axel Azriel Alfarizqy}
 % Running head uses the first author's family name only ("Gupta et al.").
 % The \ifdefined guard makes only the first loop pass take effect.
 \ifdefined\denshortauthorset\else
@@ -42,7 +42,7 @@
 
 % Keywords
 \keywords{pergeseran impor; Gulf Cooperation Council; Selat
-Hormuz; ketahanan pasokan; Indonesia}
+Hormuz; ketahanan pasokan; komoditas energi}
 
 % JEL classification codes
 \jel{F14, F51, Q41, Q48}
@@ -84,6 +84,9 @@ Hormuz; ketahanan pasokan; Indonesia}
 % CSL references support
 
 % Header includes
+\usepackage{etoolbox}
+\usepackage{needspace}
+\AtBeginDocument{\pretocmd{\section}{\Needspace{0.18\textheight}}{}{}\pretocmd{\subsection}{\Needspace{5\baselineskip}}{}{}}
 \renewcommand{\topfraction}{0.9}
 \renewcommand{\bottomfraction}{0.8}
 \renewcommand{\textfraction}{0.07}
@@ -247,16 +250,16 @@ Selat Hormuz (Gambar~\ref{fig-g02}).
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g02-titik-rawan.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Bloomberg (Berita Harian DEN, 17 November 2026), diolah DEN}
+\figsource{Bloomberg}
 \caption{Harga Minyak Brent, Januari--November 2026 (USD/Barel)}\label{fig-g01}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Analisis DEN}
+\figsource{Bloomberg}
 \caption{Titik Rawan dan Jalur Pipa Alternatif Ekspor Minyak Timur Tengah}\label{fig-g02}
 \end{minipage}
 \fignote{Catatan: Harga harian. Garis merah putus-putus menandai awal konflik
 pada hari perdagangan terakhir sebelum serangan AS--Israel ke Iran (27
-Februari 2026). Data 17 November 2026 bersifat sementara.}
+Februari 2026).}
 \end{plainfigure}
 
 Pemulihan ekspor energi Timur Tengah hingga Oktober 2026 belum
@@ -288,11 +291,11 @@ Brent di atas USD100/barel pada September-Oktober 2026.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g04-persediaan.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{IEA \emph{Oil Market Report} (Februari--November 2026), diolah DEN}
+\figsource{IEA \emph{Oil Market Report} (Februari--November 2026)}
 \caption{Total Ekspor Minyak dari Timur Tengah (Juta Barel per Hari)}\label{fig-g03}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{IEA \emph{Oil Market Report} (Februari--November 2026), diolah DEN}
+\figsource{IEA \emph{Oil Market Report} (Februari--November 2026)}
 \caption{Persediaan Minyak Global (Juta Barel)}\label{fig-g04}
 \end{minipage}
 \fignote{Catatan: Ekspor termasuk jalur pipa alternatif; Oktober 2026 tidak
@@ -307,8 +310,8 @@ AS, yang memberikan mayoritas di \emph{House} dan \emph{Senate},
 meningkatkan ekspektasi pasar terhadap pembatasan tambahan anggaran
 militer AS untuk konflik Iran. Bersamaan dengan pemulihan pasokan Timur
 Tengah dan peningkatan persediaan minyak mentah AS, harga Brent turun di
-bawah USD95/barel pada November 2026. Perkembangan ini sejalan dengan
-prakiraan IEA bahwa pasar minyak global akan kembali surplus pada
+bawah USD100/barel sejak 4 November 2026. Perkembangan ini sejalan
+dengan prakiraan IEA bahwa pasar minyak global akan kembali surplus pada
 triwulan IV 2026. Namun, serangan terhadap kapal tanker di Selat Hormuz
 masih berlanjut dan Iran serta AS belum mencapai kesepakatan, sehingga
 risiko gangguan pasokan tetap perlu diantisipasi.
@@ -390,11 +393,11 @@ data ekspor 2025 pada UN Comtrade.
 \includegraphics[width=\linewidth,height=5.8cm,keepaspectratio]{fig/g06-tujuan-gcc.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{UN Comtrade dan Trade Map, diolah DEN}
+\figsource{UN Comtrade dan Trade Map}
 \caption{Komoditas Ekspor Utama GCC, 2024 (USD Miliar)}\label{fig-g05}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{UN Comtrade dan Trade Map, diolah DEN}
+\figsource{UN Comtrade dan Trade Map}
 \caption{Negara Tujuan Ekspor GCC, 2024: Sepuluh Terbesar dan Indonesia (Persen
 dari Total Ekspor)}\label{fig-g06}
 \end{minipage}
@@ -529,12 +532,12 @@ sehingga penurunan volume ekspor UEA relatif lebih terbatas, sebesar
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g08-minyak-mentah-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Perubahan Volume Ekspor Minyak Mentah per Negara, Maret--Juli 2026
 (Persen, YoY)}\label{fig-g07}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Pangsa Volume Ekspor Minyak Mentah Dunia per Negara (Persen)}\label{fig-g08}
 \end{minipage}
 \fignote{Catatan: Kode HS 270900. YoY = Maret--Juli 2026 dibandingkan Maret--Juli
@@ -624,12 +627,12 @@ drone Ukraina terhadap sejumlah kilang minyak.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g10-produk-ringan-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Perubahan Volume Ekspor Produk Minyak Ringan per Negara, Maret--Juli
 2026 (Persen, YoY)}\label{fig-g09}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Pangsa Volume Ekspor Produk Minyak Ringan Dunia per Negara (Persen)}\label{fig-g10}
 \end{minipage}
 \fignote{Catatan: Kode HS 271012. YoY = Maret--Juli 2026 dibandingkan Maret--Juli
@@ -698,12 +701,12 @@ ekspor BBM.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g12-diesel-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Perubahan Volume Ekspor Diesel per Negara, Maret--Juli 2026 (Persen,
 YoY)}\label{fig-g11}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Pangsa Volume Ekspor Diesel Dunia per Negara (Persen)}\label{fig-g12}
 \end{minipage}
 \fignote{Catatan: Kode HS 271019. YoY = Maret--Juli 2026 dibandingkan Maret--Juli
@@ -769,11 +772,11 @@ untuk mengalirkan komoditas tersebut.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g14-lpg-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Ekspor LPG per Negara, Maret--Juli 2026 (Persen, YoY)}\label{fig-g13}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Ekspor LPG Dunia per Negara (Persen)}\label{fig-g14}
 \end{minipage}
 \fignote{Catatan: Kode HS 271112 dan 271113. YoY = Maret--Juli 2026 dibandingkan
@@ -830,18 +833,17 @@ Akibatnya, pangsa Qatar dalam ekspor LNG dunia turun dari 29,8\% menjadi
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g16-lng-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Perubahan Volume Ekspor LNG per Negara, Maret--Juli 2026 (Persen, YoY)}\label{fig-g15}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{JODI, Trade Map (data mirror), diolah DEN}
+\figsource{JODI, Trade Map}
 \caption{Pangsa Volume Ekspor LNG Dunia per Negara (Persen)}\label{fig-g16}
 \end{minipage}
 \fignote{Catatan: Kode HS 271111. YoY = Maret--Juli 2026 dibandingkan Maret--Juli
 2025. * = estimasi data mirror (impor yang dilaporkan negara mitra,
 dibagi harga acuan). Pemilihan negara mengikuti aturan pada
-Gambar~\ref{fig-g07}. Kanada (+1.385,4\%) tidak ditampilkan karena basis
-2025 sangat kecil. Pangsa berdasarkan panel JODI; GCC hanya mencakup
+Gambar~\ref{fig-g07}. Pangsa berdasarkan panel JODI; GCC hanya mencakup
 Qatar karena negara GCC lainnya tidak melaporkan ke JODI.}
 \end{plainfigure}
 
@@ -896,12 +898,12 @@ beroperasi setelah serangan drone pada 16 Maret 2026.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g18-sulfur-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Ekspor Sulfur per Negara, Maret--Juli 2026 (Persen,
 YoY)}\label{fig-g17}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Ekspor Sulfur Dunia per Negara (Persen)}\label{fig-g18}
 \end{minipage}
 \fignote{Catatan: Kode HS 250300. YoY = Maret--Juli 2026 dibandingkan Maret--Juli
@@ -957,20 +959,19 @@ dari peringkat ke-15 menjadi eksportir terbesar kesembilan dunia.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g20-baja-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Ekspor Baja Setengah Jadi per Negara, Maret--Juli 2026
 (Persen, YoY)}\label{fig-g19}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (termasuk data mirror untuk GCC), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Ekspor Baja Setengah Jadi Dunia per Negara (Persen)}\label{fig-g20}
 \end{minipage}
 \fignote{Catatan: Kode HS 720712. YoY = Maret--Juli 2026 dibandingkan Maret--Juli
 2025. Angka negara GCC berasal dari data mirror (impor yang dilaporkan
 negara mitra). Pemilihan negara mengikuti aturan pada
-Gambar~\ref{fig-g07}. Turki (+1.050,3\%) tidak ditampilkan karena basis
-2025 sangat kecil. Pangsa berdasarkan negara yang datanya tersedia pada
-bulan yang sama di kedua periode.}
+Gambar~\ref{fig-g07}. Pangsa berdasarkan negara yang datanya tersedia
+pada bulan yang sama di kedua periode.}
 \end{plainfigure}
 
 Peningkatan ekspor baja setengah jadi dunia terutama didorong oleh
@@ -1044,7 +1045,7 @@ Baja setengah jadi & 550,0 & 56,8\% & 49,6\% & 21,8\% & −4,6\% & −6,8\% & +1
 \end{tabular}
 \par\vspace{2pt}
 \begin{minipage}{\linewidth}\scriptsize
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 Catatan: Perubahan = Maret–Agustus 2026 dibandingkan Maret–Agustus 2025. Pangsa dan pemasok utama berdasarkan volume (ton); angka dalam kurung = pangsa volume impor komoditas tersebut. GCC = Arab Saudi, UEA, Qatar, Kuwait, Oman, dan Bahrain.
 \end{minipage}
 
@@ -1075,12 +1076,12 @@ perubahan asal impor tersebut tidak merata pada keenam komoditas
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g22-impor-id-pangsa-gcc.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Nilai Impor Enam Komoditas Utama Indonesia, Januari 2025--Agustus 2026
 (USD Juta)}\label{fig-g21}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor Indonesia dari GCC per Komoditas (Persen)}\label{fig-g22}
 \end{minipage}
 \fignote{Catatan: Enam komoditas = minyak mentah (HS 270900), produk minyak
@@ -1092,9 +1093,9 @@ ringan (271012), diesel (271019), LPG (271112 dan 271113), sulfur
 \begin{plainfigure}
 \centering
 \includegraphics[width=\linewidth]{fig/g23-peta-pemasok.png}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
-\caption{Pergeseran Pemasok Utama Impor Indonesia, Maret--Agustus 2025 dan
-Maret--Agustus 2026}\label{fig-g23}
+\figsource{Trade Map}
+\caption{Ilustrasi Peta Pergeseran Pemasok Utama Impor Indonesia, Maret--Agustus
+2025 dan Maret--Agustus 2026}\label{fig-g23}
 \fignote{Catatan: Pemasok utama = negara dengan volume impor terbesar. LPG =
 propana dan butana. Jalur bersifat ilustratif.}
 \end{plainfigure}
@@ -1142,24 +1143,21 @@ tersebut.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g25-id-minyak-mentah-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Impor Minyak Mentah Indonesia per Negara Asal,
 Maret--Agustus 2026 (Persen, YoY)}\label{fig-g24}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor Minyak Mentah Indonesia per Negara Asal (Persen)}\label{fig-g25}
 \end{minipage}
 \fignote{Catatan: YoY = Maret--Agustus 2026 dibandingkan Maret--Agustus 2025,
 berdasarkan volume (ton). Negara yang ditampilkan: total, GCC, negara
 yang dibahas dalam naskah, serta negara dengan kontribusi minimal ±2
 poin persentase terhadap perubahan total volume impor dan pangsa
-Mar--Agu 2025 minimal 0,5\%. Batang cokelat = GCC dan anggotanya.
-Pemasok baru tanpa volume pada periode 2025 tidak ditampilkan:
-Kazakhstan, UEA, Pantai Gading, dan Rusia. Batang Malaysia dipotong pada
-+400\%; label menunjukkan nilai sebenarnya. Grafik pangsa: lima pemasok
-non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota); label
-untuk pangsa ≥ 7\%.}
+Mar--Agu 2025 minimal 0,5\%. Batang cokelat = GCC dan anggotanya. Grafik
+pangsa: lima pemasok non-GCC terbesar pada 2026 dan GCC (gabungan
+seluruh anggota); label untuk pangsa ≥ 7\%.}
 \end{plainfigure}
 
 Pergeseran pemasok minyak mentah Indonesia lebih terlihat pada
@@ -1214,12 +1212,12 @@ dari pemasok lain, meskipun dengan harga yang lebih tinggi.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g27-id-produk-ringan-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Impor Produk Minyak Ringan Indonesia per Negara Asal,
 Maret--Agustus 2026 (Persen, YoY)}\label{fig-g26}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor Produk Minyak Ringan Indonesia per Negara Asal
 (Persen)}\label{fig-g27}
 \end{minipage}
@@ -1278,18 +1276,17 @@ rata-rata tersebut.
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g29-id-diesel-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Impor Diesel Indonesia per Negara Asal, Maret--Agustus
 2026 (Persen, YoY)}\label{fig-g28}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor Diesel Indonesia per Negara Asal (Persen)}\label{fig-g29}
 \end{minipage}
 \fignote{Catatan: YoY = Maret--Agustus 2026 dibandingkan Maret--Agustus 2025,
 berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada
-Gambar~\ref{fig-g24}. Pemasok baru tanpa volume pada periode 2025 tidak
-ditampilkan: Oman. Grafik pangsa: lima pemasok non-GCC terbesar pada
+Gambar~\ref{fig-g24}. Grafik pangsa: lima pemasok non-GCC terbesar pada
 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
 \end{plainfigure}
 
@@ -1342,18 +1339,17 @@ bulanan, rata-rata volume impor LPG pada Maret--Agustus 2026 berada
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g31-id-lpg-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Impor LPG Indonesia per Negara Asal, Maret--Agustus
 2026 (Persen, YoY)}\label{fig-g30}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor LPG Indonesia per Negara Asal (Persen)}\label{fig-g31}
 \end{minipage}
 \fignote{Catatan: YoY = Maret--Agustus 2026 dibandingkan Maret--Agustus 2025,
 berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada
-Gambar~\ref{fig-g24}. Pemasok baru tanpa volume pada periode 2025 tidak
-ditampilkan: Aljazair. Grafik pangsa: lima pemasok non-GCC terbesar pada
+Gambar~\ref{fig-g24}. Grafik pangsa: lima pemasok non-GCC terbesar pada
 2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
 \end{plainfigure}
 
@@ -1408,21 +1404,18 @@ rata-rata volume impor sulfur bulanan pada Maret-Agustus 2026 masih
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g33-id-sulfur-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Impor Sulfur Indonesia per Negara Asal, Maret--Agustus
 2026 (Persen, YoY)}\label{fig-g32}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor Sulfur Indonesia per Negara Asal (Persen)}\label{fig-g33}
 \end{minipage}
 \fignote{Catatan: YoY = Maret--Agustus 2026 dibandingkan Maret--Agustus 2025,
 berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada
-Gambar~\ref{fig-g24}. Pemasok baru tanpa volume pada periode 2025 tidak
-ditampilkan: Kazakhstan. Tidak ditampilkan karena basis 2025 sangat
-kecil: India (+141.255,2\%) dan AS (+5.768,4\%). Grafik pangsa: lima
-pemasok non-GCC terbesar pada 2026 dan GCC (gabungan seluruh anggota);
-label untuk pangsa ≥ 7\%.}
+Gambar~\ref{fig-g24}. Grafik pangsa: lima pemasok non-GCC terbesar pada
+2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
 \end{plainfigure}
 
 Penurunan pasokan dari GCC terutama diimbangi oleh peningkatan impor
@@ -1478,22 +1471,19 @@ di bawah rata-rata bulanan 2025, sementara total volume impor justru
 \includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{fig/g35-id-baja-pangsa.png}
 \end{minipage}\par
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Perubahan Volume Impor Baja Setengah Jadi Indonesia per Negara Asal,
 Maret--Agustus 2026 (Persen, YoY)}\label{fig-g34}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\linewidth}
-\figsource{Trade Map (pelapor Indonesia), diolah DEN}
+\figsource{Trade Map}
 \caption{Pangsa Volume Impor Baja Setengah Jadi Indonesia per Negara Asal
 (Persen)}\label{fig-g35}
 \end{minipage}
 \fignote{Catatan: YoY = Maret--Agustus 2026 dibandingkan Maret--Agustus 2025,
 berdasarkan volume (ton). Pemilihan negara mengikuti aturan pada
-Gambar~\ref{fig-g24}. Pemasok baru tanpa volume pada periode 2025 tidak
-ditampilkan: Arab Saudi. Batang Tiongkok dipotong pada +400\%; label
-menunjukkan nilai sebenarnya. Grafik pangsa: lima pemasok non-GCC
-terbesar pada 2026 dan GCC (gabungan seluruh anggota); label untuk
-pangsa ≥ 7\%.}
+Gambar~\ref{fig-g24}. Grafik pangsa: lima pemasok non-GCC terbesar pada
+2026 dan GCC (gabungan seluruh anggota); label untuk pangsa ≥ 7\%.}
 \end{plainfigure}
 
 Peningkatan impor baja setengah jadi terutama berasal dari Tiongkok.
@@ -1707,79 +1697,105 @@ AFP. 2026. ``Figures behind Rush for Hormuz Oil Export Alternatives.''
 \emph{Gulf News}, 1 Agustus 2026.
 \url{https://gulfnews.com/business/energy/figures-behind-rush-for-hormuz-oil-export-alternatives-1.500627246}.
 
-Al Arabiya. 2026. ``Saudi Pipeline That Bypasses Strait of Hormuz Hits
-7-Million-Barrel Goal.'' \emph{Al Arabiya English} (Bloomberg), 28 Maret
-2026.
-\url{https://english.alarabiya.net/business/energy/2026/03/28/saudi-pipeline-that-bypasses-strait-of-hormuz-hits-7millionbarrel-goal}.
-
-Al Jazeera. 2026a. ``Six Killed in Houthi Attack on Bab al-Mandeb Ship,
-Yemen's Government Says.'' \emph{Al Jazeera}, 12 Agustus 2026.
-\url{https://www.aljazeera.com/news/2026/8/12/six-killed-in-houthi-attack-on-bab-al-mandeb-ship-yemens-government-says}.
-
-Al Jazeera. 2026b. ``Saudi Arabia Says East-West Pipeline Hit by Drones
-Launched from Iraq.'' \emph{Al Jazeera}, 11 September 2026.
-\url{https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq}.
-
-Al Jazeera. 2026c. ``UAE Leaves OPEC in Blow to Oil Cartel during War on
+Al Jazeera. 2026a. ``UAE Leaves OPEC in Blow to Oil Cartel during War on
 Iran.'' \emph{Al Jazeera}, 28 April 2026.
 \url{https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec}.
 
-Al Jazeera. 2026d. ``US Extends Sanctions Waiver on Russian Oil: Why It
+Al Jazeera. 2026b. ``US Extends Sanctions Waiver on Russian Oil: Why It
 Matters.'' \emph{Al Jazeera}, 19 Mei 2026.
 \url{https://www.aljazeera.com/news/2026/5/19/us-extends-sanctions-waiver-on-russian-oil-why-it-matters}.
+
+Al Jazeera. 2026c. ``Six Killed in Houthi Attack on Bab al-Mandeb Ship,
+Yemen's Government Says.'' \emph{Al Jazeera}, 12 Agustus 2026.
+\url{https://www.aljazeera.com/news/2026/8/12/six-killed-in-houthi-attack-on-bab-al-mandeb-ship-yemens-government-says}.
+
+Al Jazeera. 2026d. ``Saudi Arabia Says East-West Pipeline Hit by Drones
+Launched from Iraq.'' \emph{Al Jazeera}, 11 September 2026.
+\url{https://www.aljazeera.com/news/2026/9/11/saudi-arabia-says-east-west-pipeline-hit-by-drones-launched-from-iraq}.
 
 ANTARA. 2026a. ``Indonesia Starts Talks to Secure Tanker Passage through
 Hormuz.'' \emph{ANTARA News}, 28 Maret 2026.
 \url{https://en.antaranews.com/news/410174/indonesia-starts-talks-to-secure-tanker-passage-through-hormuz}.
 
-ANTARA. 2026b. ``Kementerian ESDM Sebut Pasokan Minyak Mentah dari
-Nigeria Sudah Tiba.'' \emph{ANTARA Jatim}, 13 Mei 2026.
-\url{https://jatim.antaranews.com/berita/1065463/kementerian-esdm-sebut-pasokan-minyak-mentah-dari-nigeria-sudah-tiba}.
-
-ANTARA. 2026c. ``Indonesia Scraps LPG Import Duties amid Strait of
+ANTARA. 2026b. ``Indonesia Scraps LPG Import Duties amid Strait of
 Hormuz Crisis.'' \emph{ANTARA News}, 28 April 2026.
 \url{https://en.antaranews.com/news/413955/indonesia-scraps-lpg-import-duties-amid-strait-of-hormuz-crisis}.
 
-Argus Media. 2026. ``Argentina's LPG Exports to India More than
+ANTARA. 2026c. ``Kementerian ESDM Sebut Pasokan Minyak Mentah dari
+Nigeria Sudah Tiba.'' \emph{ANTARA Jatim}, 13 Mei 2026.
+\url{https://jatim.antaranews.com/berita/1065463/kementerian-esdm-sebut-pasokan-minyak-mentah-dari-nigeria-sudah-tiba}.
+
+Argus Media. 2026a. ``Indonesia to Import More US Crude on Supply
+Disruptions.'' \emph{Argus Media}, 4 Maret 2026.
+\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2796033-indonesia-to-import-more-us-crude-on-supply-disruptions}.
+
+Argus Media. 2026b. ``Argentina's LPG Exports to India More than
 Double.'' \emph{Argus Media}, 20 Maret 2026.
 \url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2804197-argentina-s-lpg-exports-to-india-more-than-double}.
 
-Azhar, Binish. 2026. ``Hormuz Disruption Drives Americas Crude Exports
-to All-Time High in May.'' \emph{S\&P Global Energy}, 8 Juni 2026.
-\url{https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/060826-hormuz-disruption-drives-americas-crude-exports-to-all-time-high-in-may}.
-
-Bikales, James. 2026. ``US Fuel Exports Hit Record High amid Iran War,
-EIA Says.'' \emph{E\&E News}, 7 Mei 2026.
-\url{https://www.eenews.net/articles/us-fuel-exports-hit-record-high-amid-iran-war-eia-says/}.
+Argus Media. 2026c. ``Red Sea Ports Now Central to Middle East Sulphur
+Supply.'' \emph{Argus Media}, 17 April 2026.
+\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2815526-red-sea-ports-now-central-to-middle-east-sulphur-supply}.
 
 Bisnis.com. 2026. ``Indonesia Bakal Impor 150 Juta Barel Minyak Mentah
 dari Rusia.'' \emph{Bisnis.com}, 24 April 2026.
 \url{https://ekonomi.bisnis.com/read/20260424/44/1969079/indonesia-bakal-impor-150-juta-barel-minyak-mentah-dari-rusia}.
 
-Bloomberg. 2026. ``Hormuz Reopening Gains Momentum as Tankers Resume
+Bloomberg. 2026a. ``Saudi Pipeline That Bypasses Strait of Hormuz Hits
+7-Million-Barrel Goal.'' \emph{Al Arabiya English} (Bloomberg), 28 Maret
+2026.
+\url{https://english.alarabiya.net/business/energy/2026/03/28/saudi-pipeline-that-bypasses-strait-of-hormuz-hits-7millionbarrel-goal}.
+
+Bloomberg. 2026b. ``Hormuz Reopening Gains Momentum as Tankers Resume
 Transit.'' \emph{World Oil}, 18 Juni 2026.
 \url{https://www.worldoil.com/news/2026/6/18/hormuz-reopening-gains-momentum-as-tankers-resume-transit}.
 
-Business Recorder. 2026. ``Indonesia to Import More US Crude Oil amid
-Mideast War.'' \emph{Business Recorder} (Reuters), 3 Maret 2026.
-\url{https://www.brecorder.com/news/40409889/indonesia-to-import-more-us-crude-oil-amid-mideast-war}.
+Bloomberg. 2026c. ``Hormuz Traffic Climbs as Supertankers Sail into
+Persian Gulf.'' \emph{gCaptain} (Bloomberg), 30 Juni 2026.
+\url{https://gcaptain.com/hormuz-traffic-climbs-as-supertankers-sail-into-persian-gulf/}.
+
+Bloomberg. 2026d. ``US-Iran Truce Collapses as Attacks Worsen, Blockade
+Restarts.'' \emph{Bloomberg}, 14 Juli 2026.
+\url{https://news.bloomberglaw.com/international-trade/us-iran-truce-collapses-as-attacks-worsen-and-blockade-returns}.
+
+Bloomberg. 2026e. ``US Pulls Diplomats from Saudi as Houthi and Iran
+Tensions Worsen.'' \emph{Bloomberg}, 22 Oktober 2026.
+
+Bloomberg. 2026f. ``Oil Declines as Iran Diplomacy Picks Up Before
+Israeli, US Votes.'' \emph{Bloomberg}, 27 Oktober 2026.
+
+Bloomberg. 2026g. ``Oil Steadies as Renewed Mideast Fighting Tests
+Supply Recovery.'' \emph{Bloomberg}, 18 November 2026.
 
 Business Today. 2026. ``Brent Oil Prices above \$100 Again after
-Khamenei Signals Hormuz Will Stay Shut.'' \emph{Business} \emph{Today},
-12 Maret 2026.
+Khamenei Signals Hormuz Will Stay Shut.'' \emph{Business Today}, 12
+Maret 2026.
 \url{https://www.businesstoday.in/markets/story/brent-oil-prices-above-100-after-khamenei-signals-hormuz-will-stay-shut-520374-2026-03-12}.
 
-Chalhoub, Jose. 2026. ``Hormuz Crisis Is Rewriting the Global LPG
-Trade.'' \emph{OilPrice.com}, 5 Agustus 2026.
-\url{https://oilprice.com/Energy/Natural-Gas/Hormuz-Crisis-Is-Rewriting-the-Global-LPG-Trade.html}.
+CNBC Indonesia. 2026. ``RI Masih Impor 20 Juta KL BBM Bensin/Tahun, Tapi
+Bukan dari Arab Cs.'' \emph{CNBC Indonesia}, 4 Mei 2026.
+\url{https://www.cnbcindonesia.com/news/20260504133312-4-732029/ri-masih-impor-20-juta-kl-bbm-bensin-tahun-tapi-bukan-dari-arab-cs}.
 
-Elimam, Ahmed, Courtney McBride, dan Eric Martin. 2026. ``US Pulls
-Diplomats from Saudi as Houthi and Iran Tensions Worsen.''
-\emph{Bloomberg}, 22 Oktober 2026.
+Daily Maverick. 2025. ``Explainer: How the Middle East War and Trump's
+Israel-Iran `Ceasefire' Caused Crude Oil Chaos.'' \emph{Daily Maverick},
+24 Juni 2025.
+\url{https://www.dailymaverick.co.za/article/2025-06-24-how-the-middle-east-war-and-trumps-israel-iran-ceasefire-caused-crude-oil-chaos}.
+
+E\&E News. 2026. ``US Fuel Exports Hit Record High amid Iran War, EIA
+Says.'' \emph{E\&E News}, 7 Mei 2026.
+\url{https://www.eenews.net/articles/us-fuel-exports-hit-record-high-amid-iran-war-eia-says/}.
+
+Egypt Oil \& Gas. 2026. ``ADNOC Restores 922,000 bbl/d Ruwais Refinery
+to Full Capacity.'' \emph{Egypt Oil \& Gas}, 3 September 2026.
+\url{https://egyptoil-gas.com/news/adnoc-restores-922000-bbl-d-ruwais-refinery-to-full-capacity/}.
 
 Enerdata. 2026. ``Saudi Arabia Restores East-West Pipeline Flows to 5.8
 mb/d.'' \emph{Daily Energy \& Climate News}, 8 Oktober 2026.
 \url{https://www.enerdata.net/publications/daily-energy-news/saudi-arabia-restores-east-west-pipeline-flows-58-mbd.html}.
+
+Energy News Beat. 2026. ``Houthis Claim Third Attack on Saudi Aramco
+Refinery in Two Weeks.'' \emph{Energy News Beat}, 18 Agustus 2026.
+\url{https://energynewsbeat.co/crude-oil/houthis-claim-third-attack-on-saudi-aramco-refinery-in-two-weeks/}.
 
 Enterprise. 2026. ``GCC Crude Exports Were 12.2 mn bbl/d in 2025, More
 than Twice What Its Hormuz Bypass Pipelines Can Carry.''
@@ -1790,30 +1806,26 @@ ETV Bharat. 2025. ``India Signs `Historic' LPG Deal with the US: Hardeep
 Puri.'' \emph{ETV Bharat}, 17 November 2025.
 \url{https://www.etvbharat.com/en/business/india-signs-historic-lpg-deal-with-the-us-enn25111700929}.
 
-Foreman, Colin. 2026. ``Refinery and LNG Damage to Slow Gulf Recovery.''
-\emph{MEED}, 29 Oktober 2026.
-\url{https://www.meed.com/refinery-and-lng-damage-to-slow-gulf-recovery}.
-
 GMK Center. 2026. ``Iran Has Banned the Export of Slabs and Flat-Rolled
 Products until the End of May.'' \emph{GMK Center}, 28 April 2026.
 \url{https://gmk.center/en/news/iran-has-banned-the-export-of-slabs-and-flat-rolled-products-until-the-end-of-may/}.
+
+Gulf News. 2026. ``Hormuz Shipping `Below Normal, but Not Stalled':
+UKMTO.'' \emph{Gulf News}, 10 November 2026.
+\url{https://gulfnews.com/world/mena/hormuz-shipping-below-normal-but-not-stalled-ukmto-1.500741839}.
 
 Halili, Gent. 2025. \emph{searoute: Python Package for Generating the
 Shortest Sea Route between Two Points}, versi 1.6.0
 \url{https://github.com/genthalili/searoute-py}.
 
-Hilotin, Jay. 2026. ``Hormuz Shipping `Below Normal, but Not Stalled':
-UKMTO.'' \emph{Gulf News}, 10 November 2026.
-\url{https://gulfnews.com/world/mena/hormuz-shipping-below-normal-but-not-stalled-ukmto-1.500741839}.
-
-Hossam, Wael. 2026. ``ADNOC Restores 922,000 bbl/d Ruwais Refinery to
-Full Capacity.'' \emph{Egypt Oil \& Gas}, 3 September 2026.
-\url{https://egyptoil-gas.com/news/adnoc-restores-922000-bbl-d-ruwais-refinery-to-full-capacity/}.
-
 Hydrocarbon Processing. 2026. ``Kuwait's Al-Zour Refinery Expected to
 Restart Two Crude Units by August 10.'' \emph{Hydrocarbon Processing},
 28 Juli 2026.
 \url{https://www.hydrocarbonprocessing.com/news/2026/07/kuwaits-al-zour-refinery-expected-to-restart-two-crude-units-by-august-10/}.
+
+ICIS. 2026. ``Corrective Phase Takes Hold in Sulphur, Middle East Risks
+Cloud Outlook.'' \emph{ICIS}, 13 Oktober 2026.
+\url{https://www.icis.com/explore/resources/news/2026/10/13/11237064/corrective-phase-takes-hold-in-sulphur-middle-east-risks-cloud-outlook/}.
 
 Indonesia Business Post. 2026. ``Vale, Huayou Consider Smelting Facility
 to Tackle Rising Global Sulphur Prices.'' \emph{Indonesia Business
@@ -1830,147 +1842,134 @@ HS 250300, 270900, 271012, 271019, 271112, 271113, dan 720712, serta
 data ekspor bulanan seluruh negara kode HS 250300, 271112, 271113, dan
 720712. \url{https://www.trademap.org}.
 
+Investortrust. 2026. ``Ketergantungan Impor LPG Naik Jadi 83,97\% pada
+2026, ESDM Siapkan Mitigasi Pasokan.'' \emph{Investortrust}, 8 April
+2026.
+\url{https://investortrust.id/business/99402/ketergantungan-impor-lpg-naik-jadi-83-97-pada-2026-esdm-siapkan-mitigasi-pasokan}.
+
 Joint Organisations Data Initiative. 2026. \emph{JODI Oil World
 Database}. Data ekspor dan produksi minyak mentah serta produk minyak
 bulanan, 2025-2026. Riyadh: International Energy Forum.
 \url{https://www.jodidata.org}.
 
-Karyza, Divya. 2026. ``Indonesia's HPAL Plants Scramble as Iran War
-Threatens Sulfur Supply.'' \emph{The Jakarta Post}, 11 Maret 2026.
-\url{https://www.thejakartapost.com/business/2026/03/13/indonesias-hpal-plants-scramble-as-iran-war-threatens-sulfur-supply}.
-
-Katadata. 2026. ``MIND ID Kembangkan Sulfur Domestik untuk Industri
+Katadata. 2026a. ``MIND ID Kembangkan Sulfur Domestik untuk Industri
 Nikel.'' \emph{Katadata}, 23 Juni 2026.
 \url{https://katadata.co.id/info/6a3a6747aa05b/mind-id-kembangkan-sulfur-domestik-untuk-industri-nikel}.
 
-Kennedy, Charles. 2026. ``Saudi Crude Output Jumps 26\% as Riyadh
-Reports Near Pre-War Production.'' \emph{OilPrice.com}, 11 November
-2026.
-\url{https://oilprice.com/Latest-Energy-News/World-News/Saudi-Crude-Output-Jumps-26-as-Riyadh-Reports-Near-Pre-War-Production.html}.
+Katadata. 2026b. ``Raih Kontrak Jangka Panjang dari AS, Bahlil Sebut
+Pasokan LPG RI Aman.'' \emph{Katadata}, 14 September 2026.
+\url{https://katadata.co.id/berita/energi/6aa7decbb97ee/raih-kontrak-jangka-panjang-dari-as-bahlil-sebut-pasokan-lpg-ri-aman}.
 
-Khan, Shariq, dan Scott DiSavino. 2026. ``US Crude Oil Output Fell in
-May while Exports Hit Record, EIA Says.'' \emph{BOE Report (Reuters)},
-31 Juli 2026.
-\url{https://boereport.com/2026/07/31/us-crude-oil-output-fell-in-may-while-exports-hit-record-eia-says/}.
-
-Kondalamahanty, Aditya. 2026. ``Indonesia to Stop Diesel Imports as It
-Shifts to 50\% Biodiesel Blend: Minister.'' \emph{S\&P Global Energy},
-21 April 2026.
-\url{https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/042126-indonesia-to-stop-diesel-imports-as-it-shifts-to-50-biodiesel-blend-minister}.
-
-Krugel, Lauren. 2026. ``AltaGas in Talks with More Asian Customers to
-Supply Fuels from B.C. Terminal: CEO.'' \emph{EnergyNow} (The Canadian
-Press), 12 Juni 2026.
-\url{https://energynow.ca/2026/06/altagas-in-talks-with-more-asian-customers-to-supply-fuels-from-b-c-terminal-ceo/}.
-
-Kurniawan, Hendry. 2026. ``Ketergantungan Impor LPG Naik Jadi 83,97\%
-pada 2026, ESDM Siapkan Mitigasi Pasokan.'' \emph{Investortrust}, 8
-April 2026.
-\url{https://investortrust.id/business/99402/ketergantungan-impor-lpg-naik-jadi-83-97-pada-2026-esdm-siapkan-mitigasi-pasokan}.
-
-Maccioni, Federico. 2026. ``ADNOC Gas Explores New Routes to Bypass
-War-Torn Hormuz.'' \emph{Baird Maritime (Reuters)}, 10 November 2026.
-\url{https://www.bairdmaritime.com/shipping/tankers/gas/adnoc-gas-explores-new-routes-to-bypass-war-torn-hormuz}.
-
-Mardiansyah, Diki. 2026. ``Harga Minyak US\$100 per Barel Bisa Dorong
-Beban Subsidi Energi hingga Rp201 Triliun.'' \emph{Kontan}, 5 Maret
-2026.
+Kontan. 2026. ``Harga Minyak US\$100 per Barel Bisa Dorong Beban Subsidi
+Energi hingga Rp201 Triliun.'' \emph{Kontan}, 5 Maret 2026.
 \url{https://industri.kontan.co.id/news/harga-minyak-us-100-per-barel-bisa-dorong-beban-subsidi-energi-hingga-rp-201-triliun}.
 
-Matsuyama, Kanoko, dan Lorelei Smillie. 2026a. ``Oil Declines as Iran
-Diplomacy Picks Up Before Israeli, US Votes.'' \emph{Bloomberg}, 27
-Oktober 2026.
+MEED. 2026. ``Refinery and LNG Damage to Slow Gulf Recovery.''
+\emph{MEED}, 29 Oktober 2026.
+\url{https://www.meed.com/refinery-and-lng-damage-to-slow-gulf-recovery}.
 
-Matsuyama, Kanoko, dan Lorelei Smillie. 2026b. ``Oil Steadies as Renewed
-Mideast Fighting Tests Supply Recovery.'' \emph{Bloomberg}, 18 November
-2026.
+OilPrice.com. 2026a. ``Iran Strikes Saudi Red Sea Refinery as Oil
+Threats Escalate.'' \emph{OilPrice.com}, 19 Maret 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Iran-Strikes-Saudi-Red-Sea-Refinery-as-Oil-Threats-Escalate.html}.
 
-Mosquera, Maria. 2026. ``Red Sea Ports Now Central to Middle East
-Sulphur Supply.'' \emph{Argus Media}, 17 April 2026.
-\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2815526-red-sea-ports-now-central-to-middle-east-sulphur-supply}.
+OilPrice.com. 2026b. ``Qatar Races to Restore LNG Exports despite Ras
+Laffan Setback.'' \emph{OilPrice.com}, 22 Juni 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Qatar-Races-to-Restore-LNG-Exports-Despite-Ras-Laffan-Setback.html}.
 
-Munroe, Tony, dan Siyi Liu. 2026. ``Explainer-What Does a US Naval
-Blockade of Iran Mean for Oil Flows?'' \emph{Al-Monitor (Reuters)}, 14
-April 2026.
-\url{https://www.al-monitor.com/originals/2026/04/explainer-what-does-us-naval-blockade-iran-mean-oil-flows}.
+OilPrice.com. 2026c. ``Hormuz Crisis Is Rewriting the Global LPG
+Trade.'' \emph{OilPrice.com}, 5 Agustus 2026.
+\url{https://oilprice.com/Energy/Natural-Gas/Hormuz-Crisis-Is-Rewriting-the-Global-LPG-Trade.html}.
 
-Nagraj, Aarti. 2026. ``Shipping Insurance Surges Again as Attacks
-Intensify over Strait of Hormuz.'' \emph{The National}, 17 Juli 2026.
-\url{https://www.thenationalnews.com/business/2026/07/17/war-risk-shipping-premium-surges-again-as-tensions-escalate-at-strait-of-hormuz/}.
+OilPrice.com. 2026d. ``Gulf Producers Find Workarounds as Hormuz
+Tensions Persist.'' \emph{OilPrice.com}, 8 September 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Gulf-Producers-Find-Workarounds-As-Hormuz-Tensions-Persist.html}.
 
-Nair, Prethika, dan Asill Bardh. 2026. ``Indonesia to Import More US
-Crude on Supply Disruptions.'' \emph{Argus Media}, 4 Maret 2026.
-\url{https://www.argusmedia.com/en/news-and-insights/latest-market-news/2796033-indonesia-to-import-more-us-crude-on-supply-disruptions}.
+OilPrice.com. 2026e. ``Saudi Crude Output Jumps 26\% as Riyadh Reports
+Near Pre-War Production.'' \emph{OilPrice.com}, 11 November 2026.
+\url{https://oilprice.com/Latest-Energy-News/World-News/Saudi-Crude-Output-Jumps-26-as-Riyadh-Reports-Near-Pre-War-Production.html}.
+
+OilPrice.com. 2026f. ``Goldman Sachs Warns of Massive Oil Glut in
+2027.'' \emph{OilPrice.com}, 16 November 2026.
 
 Organization of the Petroleum Exporting Countries. 2026. \emph{Monthly
 Oil Market Report}, November 2026. Wina: OPEC.
 
-Pandey, Manuja. 2026. ``Corrective Phase Takes Hold in Sulphur, Middle
-East Risks Cloud Outlook.'' \emph{ICIS}, 13 Oktober 2026.
-\url{https://www.icis.com/explore/resources/news/2026/10/13/11237064/corrective-phase-takes-hold-in-sulphur-middle-east-risks-cloud-outlook/}.
+Petromindo. 2026. ``Indonesia Signs Russian Crude Import Deal, First
+Cargo Expected within Weeks.'' \emph{Petromindo}, 11 Mei 2026.
+\url{https://www.petromindo.com/news/article/indonesia-signs-russian-crude-import-deal-first-cargo-expected-within-weeks}.
 
-Paraskova, Tsvetana. 2026a. ``Iran Strikes Saudi Red Sea Refinery as Oil
-Threats Escalate.'' \emph{OilPrice.com}, 19 Maret 2026.
-\url{https://oilprice.com/Latest-Energy-News/World-News/Iran-Strikes-Saudi-Red-Sea-Refinery-as-Oil-Threats-Escalate.html}.
-
-Paraskova, Tsvetana. 2026b. ``Gulf Producers Find Workarounds as Hormuz
-Tensions Persist.'' \emph{OilPrice.com}, 8 September 2026.
-\url{https://oilprice.com/Latest-Energy-News/World-News/Gulf-Producers-Find-Workarounds-As-Hormuz-Tensions-Persist.html}.
-
-Pei, Mia, Charlie Mitchell, dan Anita Nugraha. 2026. ``Indonesia Vows to
-Buy \$15 Billion of US Energy, Slashing Inflows from SE Asia.''
-\emph{S\&P Global Commodity Insights}, 20 Februari 2026.
-\url{https://www.spglobal.com/energy/en/news-research/latest-news/chemicals/022026-indonesia-to-buy-15-bil-of-us-energy-under-reciprocal-trade-agreement}.
+RBC Thought Leadership. 2026. ``Trade Zone: Grappling with Yet Another
+Critical Commodity Shortage.'' \emph{RBC Thought Leadership}, 18
+September 2026.
+\url{https://www.rbc.com/en/thought-leadership/geopolitics-trade-and-the-economy/trade-zone-grappling-with-yet-another-critical-commodity-shortage/}.
 
 Republik Indonesia. 2024. \emph{Peraturan Presiden Nomor 96 Tahun 2024
 tentang Cadangan Penyangga Energi}. Jakarta: Sekretariat Negara.
 \url{https://peraturan.go.id/files/perpres-no-96-tahun-2024.pdf}.
 
-Reuters. 2026a. ``U.S. Strategic Petroleum Reserve Falls to Lowest Level
-since 1983.'' \emph{Pipeline \& Gas Journal}, 13 Juli 2026.
-\url{https://www.pgjonline.com/news/2026/july/us-strategic-petroleum-reserve-falls-to-lowest-level-since-1983}.
+Reuters. 2026a. ``Indonesia to Import More US Crude Oil amid Mideast
+War.'' \emph{Business Recorder} (Reuters), 3 Maret 2026.
+\url{https://www.brecorder.com/news/40409889/indonesia-to-import-more-us-crude-oil-amid-mideast-war}.
 
-Reuters. 2026b. ``Indonesia Nickel Makers Trim Battery-Feed Output as
+Reuters. 2026b. ``LNG Canada Ramps Up Output as Iran War Threatens
+Global Gas Supplies.'' \emph{Baird Maritime} (Reuters), 10 Maret 2026.
+\url{https://www.bairdmaritime.com/shipping/tankers/gas/lng-canada-ramps-up-output-as-iran-war-threatens-global-gas-supplies}.
+
+Reuters. 2026c. ``Explainer-What Does a US Naval Blockade of Iran Mean
+for Oil Flows?'' \emph{Al-Monitor} (Reuters), 14 April 2026.
+\url{https://www.al-monitor.com/originals/2026/04/explainer-what-does-us-naval-blockade-iran-mean-oil-flows}.
+
+Reuters. 2026d. ``Indonesia Nickel Makers Trim Battery-Feed Output as
 Sulphur Squeeze Bites.'' \emph{Kitco News}, 14 April 2026.
 \url{https://www.kitco.com/news/off-the-wire/2026-04-14/indonesia-nickel-makers-trim-battery-feed-output-sulphur-squeeze-bites}.
-
-Reuters. 2026c. ``Hormuz LNG Traffic in October at Highest since Iran
-War Began.'' \emph{TimesLIVE}, 10 November 2026.
-\url{https://www.timeslive.co.za/news/world/2026-11-10-hormuz-lng-traffic-in-october-at-highest-since-iran-war-began/}.
-
-Reuters. 2026d. ``Qatar LNG Exports Remain Severely Disrupted despite
-Recovery in Gulf Oil Shipments.'' \emph{Cyprus Mail}, 12 Oktober 2026.
-\url{https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments}.
 
 Reuters. 2026e. ``Trans Mountain Pipeline in Canada Hits Full Capacity
 Two Years after Upgrade.'' \emph{BOE Report} (Reuters), 10 Juni 2026.
 \url{https://boereport.com/2026/06/10/trans-mountain-pipeline-in-canada-hits-full-capacity-two-years-after-upgrade/}.
 
-Reuters. 2026f. ``LNG Canada Ramps Up Output as Iran War Threatens
-Global Gas Supplies.'' \emph{Baird Maritime} (Reuters), 10 Maret 2026.
-\url{https://www.bairdmaritime.com/shipping/tankers/gas/lng-canada-ramps-up-output-as-iran-war-threatens-global-gas-supplies}.
+Reuters. 2026f. ``U.S. Strategic Petroleum Reserve Falls to Lowest Level
+since 1983.'' \emph{Pipeline \& Gas Journal}, 13 Juli 2026.
+\url{https://www.pgjonline.com/news/2026/july/us-strategic-petroleum-reserve-falls-to-lowest-level-since-1983}.
 
-S\&P Global Energy. 2026. ``China Slashes Oil Product Exports to Ensure
+Reuters. 2026g. ``US Crude Oil Output Fell in May while Exports Hit
+Record, EIA Says.'' \emph{BOE Report} (Reuters), 31 Juli 2026.
+\url{https://boereport.com/2026/07/31/us-crude-oil-output-fell-in-may-while-exports-hit-record-eia-says/}.
+
+Reuters. 2026h. ``Qatar LNG Exports Remain Severely Disrupted despite
+Recovery in Gulf Oil Shipments.'' \emph{Cyprus Mail}, 12 Oktober 2026.
+\url{https://cyprus-mail.com/2026/10/12/qatar-lng-exports-remain-severely-disrupted-despite-recovery-in-gulf-oil-shipments}.
+
+Reuters. 2026i. ``ADNOC Gas Explores New Routes to Bypass War-Torn
+Hormuz.'' \emph{Baird Maritime} (Reuters), 10 November 2026.
+\url{https://www.bairdmaritime.com/shipping/tankers/gas/adnoc-gas-explores-new-routes-to-bypass-war-torn-hormuz}.
+
+Reuters. 2026j. ``Hormuz LNG Traffic in October at Highest since Iran
+War Began.'' \emph{TimesLIVE}, 10 November 2026.
+\url{https://www.timeslive.co.za/news/world/2026-11-10-hormuz-lng-traffic-in-october-at-highest-since-iran-war-began/}.
+
+S\&P Global Commodity Insights. 2026. ``Indonesia Vows to Buy \$15
+Billion of US Energy, Slashing Inflows from SE Asia.'' \emph{S\&P Global
+Commodity Insights}, 20 Februari 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/chemicals/022026-indonesia-to-buy-15-bil-of-us-energy-under-reciprocal-trade-agreement}.
+
+S\&P Global Energy. 2026a. ``China Slashes Oil Product Exports to Ensure
 Domestic Supply: Sources.'' \emph{S\&P Global Energy}, 5 Maret 2026.
 \url{https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030526-china-slashes-oil-product-exports-to-ensure-domestic-supply-sources}.
 
-Savage, Clark. 2026. ``Houthis Claim Third Attack on Saudi Aramco
-Refinery in Two Weeks.'' \emph{Energy News Beat}, 18 Agustus 2026.
-\url{https://energynewsbeat.co/crude-oil/houthis-claim-third-attack-on-saudi-aramco-refinery-in-two-weeks/}.
+S\&P Global Energy. 2026b. ``Indonesia to Stop Diesel Imports as It
+Shifts to 50\% Biodiesel Blend: Minister.'' \emph{S\&P Global Energy},
+21 April 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/042126-indonesia-to-stop-diesel-imports-as-it-shifts-to-50-biodiesel-blend-minister}.
 
-Schutters, Lindsey. 2025. ``Explainer: How the Middle East War and
-Trump's Israel-Iran `Ceasefire' Caused Crude Oil Chaos.'' \emph{Daily
-Maverick}, 24 Juni 2025.
-\url{https://www.dailymaverick.co.za/article/2025-06-24-how-the-middle-east-war-and-trumps-israel-iran-ceasefire-caused-crude-oil-chaos}.
+S\&P Global Energy. 2026c. ``China's Semi-Finished Steel Exports Surge
+as Trade Barriers Hit Finished Products.'' \emph{S\&P Global Energy}, 8
+Mei 2026.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/metals/050826-chinas-semi-finished-steel-exports-surge-as-trade-barriers-hit-finished-products}.
 
-Setiadi, Cepi. 2026. ``Indonesia Signs Russian Crude Import Deal, First
-Cargo Expected within Weeks.'' \emph{Petromindo}, 11 Mei 2026.
-\url{https://www.petromindo.com/news/article/indonesia-signs-russian-crude-import-deal-first-cargo-expected-within-weeks}.
-
-Setiawan, Verda Nano. 2026. ``RI Masih Impor 20 Juta KL BBM
-Bensin/Tahun, Tapi Bukan dari Arab Cs.'' \emph{CNBC Indonesia}, 4 Mei
+S\&P Global Energy. 2026d. ``Hormuz Disruption Drives Americas Crude
+Exports to All-Time High in May.'' \emph{S\&P Global Energy}, 8 Juni
 2026.
-\url{https://www.cnbcindonesia.com/news/20260504133312-4-732029/ri-masih-impor-20-juta-kl-bbm-bensin-tahun-tapi-bukan-dari-arab-cs}.
+\url{https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/060826-hormuz-disruption-drives-americas-crude-exports-to-all-time-high-in-may}.
 
 Shanghai Metals Market. 2026a. ``{[}SMM Insight{]} Strait of Hormuz
 Closure: Sulfur Supply Disruption \& Indonesia MHP Cost Impact.''
@@ -1982,25 +1981,18 @@ Capacity Expansion Meets a Chinese Import Tsunami.'' \emph{SMM News}, 31
 Agustus 2026.
 \url{https://news.metal.com/newscontent/104087211-smm-analysis-indonesia-steel-market-outlook-2026-capacity-expansion-meets-a-chinese-import-tsunami}.
 
-Siekierska, Alicja, dan Wilson Fink. 2026. ``Trade Zone: Grappling with
-Yet Another Critical Commodity Shortage.'' \emph{RBC Thought
-Leadership}, 18 September 2026.
-\url{https://www.rbc.com/en/thought-leadership/geopolitics-trade-and-the-economy/trade-zone-grappling-with-yet-another-critical-commodity-shortage/}.
+Steel Market Update. 2026. ``CRU: Middle East Conflict Puts Merchant
+Slab Supply at Risk.'' \emph{Steel Market Update}, 24 April 2026.
+\url{https://www.steelmarketupdate.com/2026/04/24/cru-middle-east-conflict-puts-merchant-slab-supply-at-risk/}.
 
-Slav, Irina. 2026a. ``Qatar Races to Restore LNG Exports despite Ras
-Laffan Setback.'' \emph{OilPrice.com}, 22 Juni 2026.
-\url{https://oilprice.com/Latest-Energy-News/World-News/Qatar-Races-to-Restore-LNG-Exports-Despite-Ras-Laffan-Setback.html}.
+The Canadian Press. 2026. ``AltaGas in Talks with More Asian Customers
+to Supply Fuels from B.C. Terminal: CEO.'' \emph{EnergyNow} (The
+Canadian Press), 12 Juni 2026.
+\url{https://energynow.ca/2026/06/altagas-in-talks-with-more-asian-customers-to-supply-fuels-from-b-c-terminal-ceo/}.
 
-Slav, Irina. 2026b. ``Goldman Sachs Warns of Massive Oil Glut in 2027.''
-\emph{OilPrice.com}, 16 November 2026.
-
-Soon, Weilun. 2026. ``Hormuz Traffic Climbs as Supertankers Sail into
-Persian Gulf.'' \emph{gCaptain (Bloomberg)}, 30 Juni 2026.
-\url{https://gcaptain.com/hormuz-traffic-climbs-as-supertankers-sail-into-persian-gulf/}.
-
-Syaharani, Mela. 2026. ``Raih Kontrak Jangka Panjang dari AS, Bahlil
-Sebut Pasokan LPG RI Aman.'' \emph{Katadata}, 14 September 2026.
-\url{https://katadata.co.id/berita/energi/6aa7decbb97ee/raih-kontrak-jangka-panjang-dari-as-bahlil-sebut-pasokan-lpg-ri-aman}.
+The Jakarta Post. 2026. ``Indonesia's HPAL Plants Scramble as Iran War
+Threatens Sulfur Supply.'' \emph{The Jakarta Post}, 11 Maret 2026.
+\url{https://www.thejakartapost.com/business/2026/03/13/indonesias-hpal-plants-scramble-as-iran-war-threatens-sulfur-supply}.
 
 The Maritime Executive. 2026. ``Strike Damage Confirmed at Giant Saudi
 Refinery Complex.'' \emph{The Maritime Executive}, 28 Oktober 2026.
@@ -2010,9 +2002,13 @@ The Moscow Times. 2026. ``Russia Bans Producers from Exporting Gasoline
 Until July 31.'' \emph{The Moscow Times}, 2 April 2026.
 \url{https://www.themoscowtimes.com/2026/04/02/russia-bans-producers-from-exporting-gasoline-until-july-31-a92412}.
 
-The National. 2026. ``Kuwait Races to Contain Damage after Drone Strikes
-Oil Refinery.'' \emph{The National}, 7 April 2026.
+The National. 2026a. ``Kuwait Races to Contain Damage after Drone
+Strikes Oil Refinery.'' \emph{The National}, 7 April 2026.
 \url{https://www.thenationalnews.com/news/gulf/2026/04/07/kuwait-races-to-contain-damage-after-drone-strikes-oil-refinery/}.
+
+The National. 2026b. ``Shipping Insurance Surges Again as Attacks
+Intensify over Strait of Hormuz.'' \emph{The National}, 17 Juli 2026.
+\url{https://www.thenationalnews.com/business/2026/07/17/war-risk-shipping-premium-surges-again-as-tensions-escalate-at-strait-of-hormuz/}.
 
 The Oregon Group. 2026. ``Global Sulphur Exports Fall 33\% in Six Months
 as Iran War Strands Gulf Cargoes.'' \emph{The Oregon Group}, 22 Oktober
@@ -2044,23 +2040,9 @@ United Nations. 2026. \emph{UN Comtrade Database}. Data ekspor negara
 GCC menurut komoditas dan negara tujuan, 2024. New York: United Nations
 Statistics Division. \url{https://comtradeplus.un.org}.
 
-Wallace, Paul, Arsalan Shahla, dan Omar Tamo. 2026. ``US-Iran Truce
-Collapses as Attacks Worsen, Blockade Restarts.'' \emph{Bloomberg}, 14
-Juli 2026.
-\url{https://news.bloomberglaw.com/international-trade/us-iran-truce-collapses-as-attacks-worsen-and-blockade-returns}.
-
-Watkins, Matthew, Sunil Seepana, dan Thais Terzian. 2026. ``CRU: Middle
-East Conflict Puts Merchant Slab Supply at Risk.'' \emph{Steel Market
-Update}, 24 April 2026.
-\url{https://www.steelmarketupdate.com/2026/04/24/cru-middle-east-conflict-puts-merchant-slab-supply-at-risk/}.
-
 Yieh. 2026. ``Huayou Cobalt Halves Indonesian Nickel Plant Capacity on
 Soaring Sulfur Prices.'' \emph{Yieh}, 30 April 2026.
 \url{https://www.yieh.com/en/News/huayou-cobalt-halves-indonesian-nickel-plant-capacity-on-soaring-sulfur-prices/160363}.
-
-Zhang, Jing. 2026. ``China's Semi-Finished Steel Exports Surge as Trade
-Barriers Hit Finished Products.'' \emph{S\&P Global Energy}, 8 Mei 2026.
-\url{https://www.spglobal.com/energy/en/news-research/latest-news/metals/050826-chinas-semi-finished-steel-exports-surge-as-trade-barriers-hit-finished-products}.
 
 \end{daftarreferensi}
 
